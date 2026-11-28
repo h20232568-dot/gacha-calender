@@ -56,10 +56,9 @@
       "title": "4.6 버전 특별 방송",
       "start": "2026-09-20",
       "end": "2026-09-20",
-      "time": "20:30",
-      "note": "공식 방송 예고 공지 기준",
+      "note": "HoYoLAB 프리뷰 토론실 게시일 기준",
       "sources": [
-        "https://www.hoyolab.com/article/46691962"
+        "https://www.hoyolab.com/article/46763050"
       ]
     },
     {
@@ -440,7 +439,6 @@
       "version": "4.6",
       "title": "4.6 프리뷰 스페셜 프로그램 정보",
       "date": "2026-09-20",
-      "time": "20:30",
       "vod": "",
       "summary": "〈붕괴: 스타레일〉 4.6 버전 「달 뜨기 전, 괴수와 춤을」 프리뷰 스페셜 프로그램이 종료되었습니다. 신규 캐릭터, 신규 필드, 신규 이벤트가 곧 오픈되니 은하열차에 탑승해 새로운 모험 여정을 시작해 보세요!\n프리뷰 스페셜 프로그램 다시 보기:\n프리뷰 스페셜 프로그램 리딤코드:\nKA5SV3FJM7WX\n7S4AD2X35NE3\nMALSV2F247FP",
       "characters": [],
@@ -500,13 +498,6 @@
     }
   ],
   "codes": [
-    {
-      "game": "genshin",
-      "code": "ARCHONSANSWERS",
-      "reward": "Primogem*40, Hero's Wit*3, Mora*30,000",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
     {
       "game": "genshin",
       "code": "AZHGG7H2ZQZS",
@@ -721,6 +712,12 @@
       "url": "https://www.hoyolab.com/article/47586987"
     },
     {
+      "game": "zzz",
+      "title": "「은하의 운율」 W-엔진 프리뷰 영상",
+      "date": "2026-11-28",
+      "url": "https://www.hoyolab.com/article/47589520"
+    },
+    {
       "game": "genshin",
       "title": "「별세계 메모리얼」 웹이벤트가 기간 한정으로 오픈됩니다!",
       "date": "2026-11-27",
@@ -731,12 +728,6 @@
       "title": "HoYoFair 〈붕괴: 스타레일〉 2026 2차 창작 특별 프로그램 「레드벨벳 프라이데이」",
       "date": "2026-11-27",
       "url": "https://www.hoyolab.com/article/47580005"
-    },
-    {
-      "game": "zzz",
-      "title": "태양을 가져온 자 애니메이션 단편 「마지막 여정」 | 젠레스 존 제로",
-      "date": "2026-11-27",
-      "url": "https://www.hoyolab.com/article/47576910"
     },
     {
       "game": "zzz",
@@ -929,5 +920,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-11-28T07:44:29.875Z"
+  "updatedAt": "2026-11-28T19:59:13.902Z"
 }
