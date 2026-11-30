@@ -420,6 +420,18 @@
       ]
     },
     {
+      "id": "auto-zzz-banner-2026-12-02-2027-01-12",
+      "game": "zzz",
+      "type": "banner",
+      "title": "3.4 1차 픽업: 태양을 가져온 자 · 로빈",
+      "start": "2026-12-02",
+      "end": "2027-01-12",
+      "note": "종료 2027-01-12 15:59 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47607045"
+      ]
+    },
+    {
       "id": "auto-wuwa-banner-2026-12-03-2026-12-21",
       "game": "wuwa",
       "type": "banner",
@@ -675,6 +687,36 @@
   ],
   "news": [
     {
+      "game": "zzz",
+      "title": "로빈 캐릭터 플레이 「막간 비행」 | 젠레스 존 제로",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47606971"
+    },
+    {
+      "game": "zzz",
+      "title": "3.4 버전 「긴 나날의 끝자락」 사전 다운로드 오픈 & 업데이트 알림",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47606997"
+    },
+    {
+      "game": "zzz",
+      "title": "3.4 버전 기간 한정 채널",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47607045"
+    },
+    {
+      "game": "zzz",
+      "title": "3.4 버전 시사회 답례&기념 혜택",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47607228"
+    },
+    {
+      "game": "zzz",
+      "title": "「시사회 답례」 이벤트 설명",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47607877"
+    },
+    {
       "game": "genshin",
       "title": "「별바다 여행·즉흥」 참여 시 알록달록 선물함 재화 「영롱한 결정」 획득 가능",
       "date": "2026-11-29",
@@ -685,18 +727,6 @@
       "title": "「폼폼 갤러리 | 지금, 뭇별을 웃음으로•2」",
       "date": "2026-11-29",
       "url": "https://www.hoyolab.com/article/47597060"
-    },
-    {
-      "game": "zzz",
-      "title": "ZTALK | 태양을 가져온 자 디자인 비하인드",
-      "date": "2026-11-29",
-      "url": "https://www.hoyolab.com/article/47597058"
-    },
-    {
-      "game": "zzz",
-      "title": "여명 전의 결전 | 자료 공유",
-      "date": "2026-11-29",
-      "url": "https://www.hoyolab.com/article/47597306"
     },
     {
       "game": "zzz",
@@ -715,24 +745,6 @@
       "title": "〈젠레스 존 제로〉 3.4 버전 하이라이트",
       "date": "2026-11-29",
       "url": "https://www.hoyolab.com/article/47600285"
-    },
-    {
-      "game": "zzz",
-      "title": "태양을 가져온 자 EP 「Triple Threat」 | 젠레스 존 제로",
-      "date": "2026-11-28",
-      "url": "https://www.hoyolab.com/article/47586861"
-    },
-    {
-      "game": "zzz",
-      "title": "New Eridan Vol.08 I 은하의 리듬",
-      "date": "2026-11-28",
-      "url": "https://www.hoyolab.com/article/47586987"
-    },
-    {
-      "game": "zzz",
-      "title": "「은하의 운율」 W-엔진 프리뷰 영상",
-      "date": "2026-11-28",
-      "url": "https://www.hoyolab.com/article/47589520"
     },
     {
       "game": "genshin",
@@ -919,5 +931,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-11-29T20:29:27.266Z"
+  "updatedAt": "2026-11-30T08:15:37.369Z"
 }
