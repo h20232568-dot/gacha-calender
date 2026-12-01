@@ -688,12 +688,6 @@
   "news": [
     {
       "game": "zzz",
-      "title": "로빈 캐릭터 플레이 「막간 비행」 | 젠레스 존 제로",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47606971"
-    },
-    {
-      "game": "zzz",
       "title": "3.4 버전 「긴 나날의 끝자락」 사전 다운로드 오픈 & 업데이트 알림",
       "date": "2026-11-30",
       "url": "https://www.hoyolab.com/article/47606997"
@@ -717,6 +711,30 @@
       "url": "https://www.hoyolab.com/article/47607877"
     },
     {
+      "game": "zzz",
+      "title": "판매 불가 영상 | 로빈",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47609690"
+    },
+    {
+      "game": "zzz",
+      "title": "3.4 버전 「상점」 업데이트 안내",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47610158"
+    },
+    {
+      "game": "zzz",
+      "title": "신규 스토리: 메인 스토리 시즌 3 제5장 「긴 나날의 끝자락」",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47610256"
+    },
+    {
+      "game": "zzz",
+      "title": "「연극 같은 꿈에 빠지다」 이벤트 설명",
+      "date": "2026-11-30",
+      "url": "https://www.hoyolab.com/article/47610417"
+    },
+    {
       "game": "genshin",
       "title": "「별바다 여행·즉흥」 참여 시 알록달록 선물함 재화 「영롱한 결정」 획득 가능",
       "date": "2026-11-29",
@@ -727,24 +745,6 @@
       "title": "「폼폼 갤러리 | 지금, 뭇별을 웃음으로•2」",
       "date": "2026-11-29",
       "url": "https://www.hoyolab.com/article/47597060"
-    },
-    {
-      "game": "zzz",
-      "title": "리두 개선 토크 Vol.16 | 리두로의 귀환 편",
-      "date": "2026-11-29",
-      "url": "https://www.hoyolab.com/article/47597511"
-    },
-    {
-      "game": "zzz",
-      "title": "「몽환의 흑염」 W-엔진 프리뷰 영상",
-      "date": "2026-11-29",
-      "url": "https://www.hoyolab.com/article/47599780"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 3.4 버전 하이라이트",
-      "date": "2026-11-29",
-      "url": "https://www.hoyolab.com/article/47600285"
     },
     {
       "game": "genshin",
@@ -931,5 +931,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-11-30T08:15:37.369Z"
+  "updatedAt": "2026-12-01T01:58:39.877Z"
 }
