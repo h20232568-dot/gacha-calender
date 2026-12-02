@@ -312,12 +312,12 @@
       "id": "auto-hsr-banner-2026-11-11-2026-12-22",
       "game": "hsr",
       "type": "banner",
-      "title": "4.7 1차 픽업: 에이언즈★아하",
+      "title": "4.7 1차 픽업: 에이언즈★아하 · 아케론 · 단항•음월 · 경원",
       "start": "2026-11-11",
       "end": "2026-12-22",
       "note": "종료 2026-12-22 16:00 (KST)",
       "sources": [
-        "https://www.hoyolab.com/article/47385253"
+        "https://www.hoyolab.com/article/47618004"
       ]
     },
     {
@@ -429,6 +429,18 @@
       "note": "종료 2027-01-12 15:59 (KST)",
       "sources": [
         "https://www.hoyolab.com/article/47607045"
+      ]
+    },
+    {
+      "id": "auto-zzz-collab-47628511",
+      "game": "zzz",
+      "type": "collab",
+      "title": "[폴리크롬 보상] 〈젠레스 존 제로〉×〈붕괴: 스타레일〉 콜라보 오픈 | 토론에 참여하고 댓글 장식 받기!",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "note": "공지 게시일 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47628511"
       ]
     },
     {
@@ -595,13 +607,6 @@
     },
     {
       "game": "hsr",
-      "code": "NS4DU8AAGXBP",
-      "reward": "50 stellar jade and 10k credits",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
       "code": "OMEGA",
       "reward": "60 stellar jade and one fuel",
       "expires": "",
@@ -623,8 +628,8 @@
     },
     {
       "game": "zzz",
-      "code": "HOLLOWRUN33",
-      "reward": "Polychrome*20, Denny*2,222",
+      "code": "3BRINGER1202",
+      "reward": "Polychrome*120",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -637,21 +642,7 @@
     },
     {
       "game": "zzz",
-      "code": "INKSHIFT33",
-      "reward": "Polychrome*20, Denny*2,222",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "zzz",
       "code": "INKSHIFT34",
-      "reward": "Polychrome*20, Denny*2,222",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "zzz",
-      "code": "LEVELUP33",
       "reward": "Polychrome*20, Denny*2,222",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
@@ -688,51 +679,57 @@
   "news": [
     {
       "game": "zzz",
-      "title": "3.4 버전 「긴 나날의 끝자락」 사전 다운로드 오픈 & 업데이트 알림",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47606997"
+      "title": "3.4 버전 「긴 나날의 끝자락」 업데이트 공지",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47627486"
     },
     {
       "game": "zzz",
-      "title": "3.4 버전 기간 한정 채널",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47607045"
+      "title": "3.4 버전 발견한 문제 및 게임 최적화 (업데이트 중)",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47628017"
     },
     {
       "game": "zzz",
-      "title": "3.4 버전 시사회 답례&기념 혜택",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47607228"
+      "title": "[폴리크롬 보상] 〈젠레스 존 제로〉×〈붕괴: 스타레일〉 콜라보 오픈 | 토론에 참여하고 댓글 장식 받기!",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47628511"
+    },
+    {
+      "game": "hsr",
+      "title": "4.7 버전 이벤트 워프 (2)",
+      "date": "2026-12-01",
+      "url": "https://www.hoyolab.com/article/47618004"
     },
     {
       "game": "zzz",
-      "title": "「시사회 답례」 이벤트 설명",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47607877"
+      "title": "「뛰어난 파트너」 업데이트 안내",
+      "date": "2026-12-01",
+      "url": "https://www.hoyolab.com/article/47620030"
     },
     {
       "game": "zzz",
-      "title": "판매 불가 영상 | 로빈",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47609690"
+      "title": "「잠재력 예행·뇌성의 깃털」 이벤트 설명",
+      "date": "2026-12-01",
+      "url": "https://www.hoyolab.com/article/47620104"
     },
     {
       "game": "zzz",
-      "title": "3.4 버전 「상점」 업데이트 안내",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47610158"
+      "title": "「비비안」, 「귤복복」 잠재력 활성화 메커니즘 소개",
+      "date": "2026-12-01",
+      "url": "https://www.hoyolab.com/article/47620291"
     },
     {
       "game": "zzz",
-      "title": "신규 스토리: 메인 스토리 시즌 3 제5장 「긴 나날의 끝자락」",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47610256"
+      "title": "New Eridan Vol.08 I 맑은 밤의 여유",
+      "date": "2026-12-01",
+      "url": "https://www.hoyolab.com/article/47620815"
     },
     {
       "game": "zzz",
-      "title": "「연극 같은 꿈에 빠지다」 이벤트 설명",
-      "date": "2026-11-30",
-      "url": "https://www.hoyolab.com/article/47610417"
+      "title": "독점 기사 | 긴 나날의 끝자락",
+      "date": "2026-12-01",
+      "url": "https://www.hoyolab.com/article/47621105"
     },
     {
       "game": "genshin",
@@ -823,12 +820,6 @@
       "title": "「은하열차 공략 가이드」 웹 페이지 업데이트, 4.7 버전 공략 공모 이벤트 절찬리 진행 중!",
       "date": "2026-11-16",
       "url": "https://www.hoyolab.com/article/47464625"
-    },
-    {
-      "game": "hsr",
-      "title": "낙원에 온 걸 환영해 | 스타프로스터에서 온 초청장",
-      "date": "2026-11-14",
-      "url": "https://www.hoyolab.com/article/47436372"
     },
     {
       "game": "wuwa",
@@ -931,5 +922,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-01T01:58:39.877Z"
+  "updatedAt": "2026-12-02T02:20:58.220Z"
 }
