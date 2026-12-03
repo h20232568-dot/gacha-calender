@@ -454,6 +454,19 @@
       "sources": [
         "https://wutheringwaves.kurogames.com/en/main/news/detail/5736"
       ]
+    },
+    {
+      "id": "auto-genshin-broadcast-7.3",
+      "game": "genshin",
+      "type": "broadcast",
+      "title": "7.3 버전 특별 방송",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "time": "21:00",
+      "note": "공식 방송 예고 공지 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47629506"
+      ]
     }
   ],
   "broadcasts": [
@@ -572,6 +585,13 @@
     },
     {
       "game": "hsr",
+      "code": "7B4VU9SSYEVT",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "hsr",
       "code": "AEONAHA",
       "reward": "",
       "expires": "",
@@ -628,13 +648,6 @@
     },
     {
       "game": "zzz",
-      "code": "3BRINGER1202",
-      "reward": "Polychrome*120",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "zzz",
       "code": "HOLLOWRUN34",
       "reward": "Polychrome*20, Denny*2,222",
       "expires": "",
@@ -679,57 +692,63 @@
   "news": [
     {
       "game": "zzz",
-      "title": "3.4 버전 「긴 나날의 끝자락」 업데이트 공지",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47627486"
+      "title": "🎁공허 사냥꾼&결사 에이전트 「태양을 가져온 자」 출시 기념 이벤트",
+      "date": "2026-12-03",
+      "url": "https://www.hoyolab.com/article/47643023"
     },
     {
       "game": "zzz",
-      "title": "3.4 버전 발견한 문제 및 게임 최적화 (업데이트 중)",
+      "title": "생일 축하해, 의현 | 제자들과 함께하는 생일",
+      "date": "2026-12-03",
+      "url": "https://www.hoyolab.com/article/47643179"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 7.3 버전 특별 방송 예고",
       "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47628017"
+      "url": "https://www.hoyolab.com/article/47629506"
     },
     {
       "game": "zzz",
-      "title": "[폴리크롬 보상] 〈젠레스 존 제로〉×〈붕괴: 스타레일〉 콜라보 오픈 | 토론에 참여하고 댓글 장식 받기!",
+      "title": "「Bangboo」 설명서 | 「폼폼」",
       "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47628511"
+      "url": "https://www.hoyolab.com/article/47629507"
+    },
+    {
+      "game": "zzz",
+      "title": "[폴리크롬 보상] 3.4 버전 HoYoverse 충전센터 공유 이벤트——제1탄",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47629509"
+    },
+    {
+      "game": "zzz",
+      "title": "부하인드 스토리 | 「폼폼」",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47629675"
+    },
+    {
+      "game": "zzz",
+      "title": "「Bangboo」 설명서 | 몽유부",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47629830"
+    },
+    {
+      "game": "zzz",
+      "title": "부하인드 스토리 | 몽유부",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47630002"
+    },
+    {
+      "game": "zzz",
+      "title": "태양을 가져온 자 코스튬 「맑은 밤의 여유」 구매 관련 문제 안내 및 해결 방안",
+      "date": "2026-12-02",
+      "url": "https://www.hoyolab.com/article/47633104"
     },
     {
       "game": "hsr",
       "title": "4.7 버전 이벤트 워프 (2)",
       "date": "2026-12-01",
       "url": "https://www.hoyolab.com/article/47618004"
-    },
-    {
-      "game": "zzz",
-      "title": "「뛰어난 파트너」 업데이트 안내",
-      "date": "2026-12-01",
-      "url": "https://www.hoyolab.com/article/47620030"
-    },
-    {
-      "game": "zzz",
-      "title": "「잠재력 예행·뇌성의 깃털」 이벤트 설명",
-      "date": "2026-12-01",
-      "url": "https://www.hoyolab.com/article/47620104"
-    },
-    {
-      "game": "zzz",
-      "title": "「비비안」, 「귤복복」 잠재력 활성화 메커니즘 소개",
-      "date": "2026-12-01",
-      "url": "https://www.hoyolab.com/article/47620291"
-    },
-    {
-      "game": "zzz",
-      "title": "New Eridan Vol.08 I 맑은 밤의 여유",
-      "date": "2026-12-01",
-      "url": "https://www.hoyolab.com/article/47620815"
-    },
-    {
-      "game": "zzz",
-      "title": "독점 기사 | 긴 나날의 끝자락",
-      "date": "2026-12-01",
-      "url": "https://www.hoyolab.com/article/47621105"
     },
     {
       "game": "genshin",
@@ -790,12 +809,6 @@
       "title": "7.2 버전 HoYoverse 충전센터 공유 시 원석 획득 기회 증정 이벤트——제2회",
       "date": "2026-11-24",
       "url": "https://www.hoyolab.com/article/47546927"
-    },
-    {
-      "game": "genshin",
-      "title": "「종착지가 하나뿐이라고 해도, 길은 여러 갈래니까」 | 「린네아」·심층 탐구",
-      "date": "2026-11-22",
-      "url": "https://www.hoyolab.com/article/47526860"
     },
     {
       "game": "genshin",
@@ -922,5 +935,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-02T02:20:58.220Z"
+  "updatedAt": "2026-12-03T07:12:47.611Z"
 }
