@@ -669,6 +669,13 @@
     },
     {
       "game": "zzz",
+      "code": "RETURN2ZZZ",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "zzz",
       "code": "ZENLESSGIFT",
       "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
       "expires": "",
@@ -691,6 +698,36 @@
   ],
   "news": [
     {
+      "game": "genshin",
+      "title": "「지맥의 격류」 이벤트: 「장금의 꽃」, 「계시의 꽃」 2배 드랍!",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47654970"
+    },
+    {
+      "game": "genshin",
+      "title": "「기나긴 밤」 웹이벤트 기간 한정 오픈!",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47654973"
+    },
+    {
+      "game": "hsr",
+      "title": "일부 게임 오류 문제 복구 안내",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47654715"
+    },
+    {
+      "game": "zzz",
+      "title": "3.4 버전 「기이한 미궁」 콘텐츠 업데이트 소개 (하)",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47654971"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 3.4 버전 캐릭터 아이콘",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47655485"
+    },
+    {
       "game": "zzz",
       "title": "🎁공허 사냥꾼&결사 에이전트 「태양을 가져온 자」 출시 기념 이벤트",
       "date": "2026-12-03",
@@ -703,40 +740,28 @@
       "url": "https://www.hoyolab.com/article/47643179"
     },
     {
+      "game": "zzz",
+      "title": "코스튬 [로빈·은하의 리듬] 출시!",
+      "date": "2026-12-03",
+      "url": "https://www.hoyolab.com/article/47646007"
+    },
+    {
+      "game": "zzz",
+      "title": "코스튬 [태양을 가져온 자·맑은 밤의 여유] 출시!",
+      "date": "2026-12-03",
+      "url": "https://www.hoyolab.com/article/47646126"
+    },
+    {
+      "game": "zzz",
+      "title": "3.4 버전 「기이한 미궁」 콘텐츠 업데이트 소개 (상)",
+      "date": "2026-12-03",
+      "url": "https://www.hoyolab.com/article/47646255"
+    },
+    {
       "game": "genshin",
       "title": "원신 | 7.3 버전 특별 방송 예고",
       "date": "2026-12-02",
       "url": "https://www.hoyolab.com/article/47629506"
-    },
-    {
-      "game": "zzz",
-      "title": "「Bangboo」 설명서 | 「폼폼」",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47629507"
-    },
-    {
-      "game": "zzz",
-      "title": "[폴리크롬 보상] 3.4 버전 HoYoverse 충전센터 공유 이벤트——제1탄",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47629509"
-    },
-    {
-      "game": "zzz",
-      "title": "부하인드 스토리 | 「폼폼」",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47629675"
-    },
-    {
-      "game": "zzz",
-      "title": "「Bangboo」 설명서 | 몽유부",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47629830"
-    },
-    {
-      "game": "zzz",
-      "title": "부하인드 스토리 | 몽유부",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47630002"
     },
     {
       "game": "zzz",
@@ -800,21 +825,9 @@
     },
     {
       "game": "genshin",
-      "title": "[원석 보상] 자백 & 린네아 토픽 토론! 참여 시 원석 획득 가능!",
-      "date": "2026-11-24",
-      "url": "https://www.hoyolab.com/article/47546919"
-    },
-    {
-      "game": "genshin",
       "title": "7.2 버전 HoYoverse 충전센터 공유 시 원석 획득 기회 증정 이벤트——제2회",
       "date": "2026-11-24",
       "url": "https://www.hoyolab.com/article/47546927"
-    },
-    {
-      "game": "genshin",
-      "title": "사직신으로 모셔졌으니, 사직신으로 죽어야지요——자백·심층 탐구",
-      "date": "2026-11-22",
-      "url": "https://www.hoyolab.com/article/47529570"
     },
     {
       "game": "hsr",
@@ -827,12 +840,6 @@
       "title": "한정 ★5 캐릭터 로그인 즉시 수령",
       "date": "2026-11-20",
       "url": "https://www.hoyolab.com/article/47507004"
-    },
-    {
-      "game": "hsr",
-      "title": "「은하열차 공략 가이드」 웹 페이지 업데이트, 4.7 버전 공략 공모 이벤트 절찬리 진행 중!",
-      "date": "2026-11-16",
-      "url": "https://www.hoyolab.com/article/47464625"
     },
     {
       "game": "wuwa",
@@ -935,5 +942,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-03T07:12:47.611Z"
+  "updatedAt": "2026-12-04T07:54:30.811Z"
 }
