@@ -537,7 +537,14 @@
     {
       "game": "genshin",
       "code": "AZHGG7H2ZQZS",
-      "reward": "",
+      "reward": "Mora*10000, Adventurer's Experience*10, Fine Enhancement Ore*5, Stir-Fried Fish Noodles*5, Jueyun Chili Chicken*5",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
+      "code": "BDDXLL2RKD9S",
+      "reward": "Primogem*60, Adventurer's Experience*5",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -545,6 +552,13 @@
       "game": "genshin",
       "code": "CDOF4X83H7X2",
       "reward": "Mora*10000, Adventurer's Experience*10, Fine Enhancement Ore*5, Stir-Fried Fish Noodles*5, Jueyun Chili Chicken*5",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
+      "code": "CRYOARCHONAFS",
+      "reward": "Primogem*100, Hero's Wit*5",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -566,6 +580,20 @@
       "game": "genshin",
       "code": "QYJWFB784MFL",
       "reward": "Primogem*60, Adventurer's Experience*5",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
+      "code": "THEHEADMAID",
+      "reward": "Primogem*100, Mora*50000",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
+      "code": "THEWORLDSHELOVES",
+      "reward": "Primogem*100, Mystic Enhancement Ore*10",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -670,7 +698,7 @@
     {
       "game": "zzz",
       "code": "RETURN2ZZZ",
-      "reward": "",
+      "reward": "Polychrome*60, Denny*6,666",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -708,6 +736,42 @@
       "title": "「기나긴 밤」 웹이벤트 기간 한정 오픈!",
       "date": "2026-12-04",
       "url": "https://www.hoyolab.com/article/47654973"
+    },
+    {
+      "game": "genshin",
+      "title": "이벤트 참여 시 [뒤얽힌 인연x10] 획득 가능!",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47660807"
+    },
+    {
+      "game": "genshin",
+      "title": "7.3 버전 미리보기 토론방! 총 뒤얽힌 인연 500개가 뿌려질 예정이에요~",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47662629"
+    },
+    {
+      "game": "genshin",
+      "title": "원신·티바트 메모리얼 스테이션 오픈!",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47663312"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 7.3 버전 PV 「그녀가 사랑한 세상」",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47663783"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 7.3 버전 「그녀가 사랑한 세상」 이벤트 총정리",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47663960"
+    },
+    {
+      "game": "genshin",
+      "title": "7.3 버전 이벤트 일정",
+      "date": "2026-12-04",
+      "url": "https://www.hoyolab.com/article/47665080"
     },
     {
       "game": "hsr",
@@ -758,12 +822,6 @@
       "url": "https://www.hoyolab.com/article/47646255"
     },
     {
-      "game": "genshin",
-      "title": "원신 | 7.3 버전 특별 방송 예고",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47629506"
-    },
-    {
       "game": "zzz",
       "title": "태양을 가져온 자 코스튬 「맑은 밤의 여유」 구매 관련 문제 안내 및 해결 방안",
       "date": "2026-12-02",
@@ -776,40 +834,16 @@
       "url": "https://www.hoyolab.com/article/47618004"
     },
     {
-      "game": "genshin",
-      "title": "「별바다 여행·즉흥」 참여 시 알록달록 선물함 재화 「영롱한 결정」 획득 가능",
-      "date": "2026-11-29",
-      "url": "https://www.hoyolab.com/article/47597059"
-    },
-    {
       "game": "hsr",
       "title": "「폼폼 갤러리 | 지금, 뭇별을 웃음으로•2」",
       "date": "2026-11-29",
       "url": "https://www.hoyolab.com/article/47597060"
     },
     {
-      "game": "genshin",
-      "title": "「별세계 메모리얼」 웹이벤트가 기간 한정으로 오픈됩니다!",
-      "date": "2026-11-27",
-      "url": "https://www.hoyolab.com/article/47579095"
-    },
-    {
       "game": "hsr",
       "title": "HoYoFair 〈붕괴: 스타레일〉 2026 2차 창작 특별 프로그램 「레드벨벳 프라이데이」",
       "date": "2026-11-27",
       "url": "https://www.hoyolab.com/article/47580005"
-    },
-    {
-      "game": "genshin",
-      "title": "「투지 포착」 이벤트: 재미있는 촬영 도전",
-      "date": "2026-11-25",
-      "url": "https://www.hoyolab.com/article/47558481"
-    },
-    {
-      "game": "genshin",
-      "title": "「종말의 서막」 시리즈 월페이퍼 배포!",
-      "date": "2026-11-25",
-      "url": "https://www.hoyolab.com/article/47558483"
     },
     {
       "game": "hsr",
@@ -822,12 +856,6 @@
       "title": "4.7 버전 디스코드 퀘스트 종료 예정!",
       "date": "2026-11-25",
       "url": "https://www.hoyolab.com/article/47559323"
-    },
-    {
-      "game": "genshin",
-      "title": "7.2 버전 HoYoverse 충전센터 공유 시 원석 획득 기회 증정 이벤트——제2회",
-      "date": "2026-11-24",
-      "url": "https://www.hoyolab.com/article/47546927"
     },
     {
       "game": "hsr",
@@ -942,5 +970,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-04T07:54:30.811Z"
+  "updatedAt": "2026-12-04T20:47:58.544Z"
 }
