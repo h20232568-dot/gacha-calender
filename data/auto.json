@@ -733,16 +733,16 @@
   ],
   "news": [
     {
+      "game": "genshin",
+      "title": "그녀의 「족쇄」, 그녀의 「자애」——아나스타샤의 일화",
+      "date": "2026-12-05",
+      "url": "https://www.hoyolab.com/article/47682678"
+    },
+    {
       "game": "zzz",
       "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
       "date": "2026-12-05",
       "url": "https://www.hoyolab.com/article/47677689"
-    },
-    {
-      "game": "genshin",
-      "title": "「지맥의 격류」 이벤트: 「장금의 꽃」, 「계시의 꽃」 2배 드랍!",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47654970"
     },
     {
       "game": "genshin",
@@ -977,5 +977,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-05T07:42:19.676Z"
+  "updatedAt": "2026-12-05T20:27:27.839Z"
 }
