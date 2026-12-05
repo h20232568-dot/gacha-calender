@@ -536,6 +536,13 @@
   "codes": [
     {
       "game": "genshin",
+      "code": "ANASTASYA",
+      "reward": "Mora*20000, Hero's Wit*2, Mystic Enhancement Ore*2",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
       "code": "AZHGG7H2ZQZS",
       "reward": "Mora*10000, Adventurer's Experience*10, Fine Enhancement Ore*5, Stir-Fried Fish Noodles*5, Jueyun Chili Chicken*5",
       "expires": "",
@@ -726,6 +733,12 @@
   ],
   "news": [
     {
+      "game": "zzz",
+      "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
+      "date": "2026-12-05",
+      "url": "https://www.hoyolab.com/article/47677689"
+    },
+    {
       "game": "genshin",
       "title": "「지맥의 격류」 이벤트: 「장금의 꽃」, 「계시의 꽃」 2배 드랍!",
       "date": "2026-12-04",
@@ -820,12 +833,6 @@
       "title": "3.4 버전 「기이한 미궁」 콘텐츠 업데이트 소개 (상)",
       "date": "2026-12-03",
       "url": "https://www.hoyolab.com/article/47646255"
-    },
-    {
-      "game": "zzz",
-      "title": "태양을 가져온 자 코스튬 「맑은 밤의 여유」 구매 관련 문제 안내 및 해결 방안",
-      "date": "2026-12-02",
-      "url": "https://www.hoyolab.com/article/47633104"
     },
     {
       "game": "hsr",
@@ -970,5 +977,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-04T20:47:58.544Z"
+  "updatedAt": "2026-12-05T07:42:19.676Z"
 }
