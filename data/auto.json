@@ -734,6 +734,18 @@
   "news": [
     {
       "game": "genshin",
+      "title": "캐릭터 스킬 쇼케이스——「부활한 얼음 왕관」·아나스타샤",
+      "date": "2026-12-06",
+      "url": "https://www.hoyolab.com/article/47695382"
+    },
+    {
+      "game": "zzz",
+      "title": "Fairy 독점 정보 | 「태양을 가져온 자」",
+      "date": "2026-12-06",
+      "url": "https://www.hoyolab.com/article/47695381"
+    },
+    {
+      "game": "genshin",
       "title": "그녀의 「족쇄」, 그녀의 「자애」——아나스타샤의 일화",
       "date": "2026-12-05",
       "url": "https://www.hoyolab.com/article/47682678"
@@ -743,12 +755,6 @@
       "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
       "date": "2026-12-05",
       "url": "https://www.hoyolab.com/article/47677689"
-    },
-    {
-      "game": "genshin",
-      "title": "「기나긴 밤」 웹이벤트 기간 한정 오픈!",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47654973"
     },
     {
       "game": "genshin",
@@ -803,12 +809,6 @@
       "title": "〈젠레스 존 제로〉 3.4 버전 캐릭터 아이콘",
       "date": "2026-12-04",
       "url": "https://www.hoyolab.com/article/47655485"
-    },
-    {
-      "game": "zzz",
-      "title": "🎁공허 사냥꾼&결사 에이전트 「태양을 가져온 자」 출시 기념 이벤트",
-      "date": "2026-12-03",
-      "url": "https://www.hoyolab.com/article/47643023"
     },
     {
       "game": "zzz",
@@ -977,5 +977,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-05T20:27:27.839Z"
+  "updatedAt": "2026-12-06T07:28:19.725Z"
 }
