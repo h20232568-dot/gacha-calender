@@ -734,6 +734,24 @@
   "news": [
     {
       "game": "genshin",
+      "title": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
+      "date": "2026-12-07",
+      "url": "https://www.hoyolab.com/article/47710161"
+    },
+    {
+      "game": "hsr",
+      "title": "무명계 | 종말의 종착점에서, 뭇별이 답하리라.",
+      "date": "2026-12-07",
+      "url": "https://www.hoyolab.com/article/47710157"
+    },
+    {
+      "game": "zzz",
+      "title": "「다과회에선 마음껏 털어놓자!」 이벤트 설명",
+      "date": "2026-12-07",
+      "url": "https://www.hoyolab.com/article/47710159"
+    },
+    {
+      "game": "genshin",
       "title": "캐릭터 스킬 쇼케이스——「부활한 얼음 왕관」·아나스타샤",
       "date": "2026-12-06",
       "url": "https://www.hoyolab.com/article/47695382"
@@ -755,12 +773,6 @@
       "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
       "date": "2026-12-05",
       "url": "https://www.hoyolab.com/article/47677689"
-    },
-    {
-      "game": "genshin",
-      "title": "이벤트 참여 시 [뒤얽힌 인연x10] 획득 가능!",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47660807"
     },
     {
       "game": "genshin",
@@ -809,12 +821,6 @@
       "title": "〈젠레스 존 제로〉 3.4 버전 캐릭터 아이콘",
       "date": "2026-12-04",
       "url": "https://www.hoyolab.com/article/47655485"
-    },
-    {
-      "game": "zzz",
-      "title": "생일 축하해, 의현 | 제자들과 함께하는 생일",
-      "date": "2026-12-03",
-      "url": "https://www.hoyolab.com/article/47643179"
     },
     {
       "game": "zzz",
@@ -869,12 +875,6 @@
       "title": "「차원 분열」 이벤트: 차원 장신구 기간 한정 2배 드랍",
       "date": "2026-11-22",
       "url": "https://www.hoyolab.com/article/47526861"
-    },
-    {
-      "game": "hsr",
-      "title": "한정 ★5 캐릭터 로그인 즉시 수령",
-      "date": "2026-11-20",
-      "url": "https://www.hoyolab.com/article/47507004"
     },
     {
       "game": "wuwa",
@@ -977,5 +977,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-06T07:28:19.725Z"
+  "updatedAt": "2026-12-07T08:03:53.440Z"
 }
