@@ -136,6 +136,30 @@
       ]
     },
     {
+      "id": "auto-hsr-banner-2026-09-30-2026-10-21",
+      "game": "hsr",
+      "type": "banner",
+      "title": "4.6 1차 픽업: 에바네시아",
+      "start": "2026-09-30",
+      "end": "2026-10-21",
+      "note": "종료 2026-10-21 12:59 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/46851682"
+      ]
+    },
+    {
+      "id": "auto-hsr-banner-2026-09-30-2026-11-10",
+      "game": "hsr",
+      "type": "banner",
+      "title": "4.6 1차 픽업: 펄",
+      "start": "2026-09-30",
+      "end": "2026-11-10",
+      "note": "종료 2026-11-10 16:00 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47142215"
+      ]
+    },
+    {
       "id": "auto-wuwa-banner-2026-09-30-2026-10-22",
       "game": "wuwa",
       "type": "banner",
@@ -726,6 +750,30 @@
   "news": [
     {
       "game": "genshin",
+      "title": "7.3 버전 「그녀가 사랑한 세상」 신규 무기 안내",
+      "date": "2026-12-08",
+      "url": "https://www.hoyolab.com/article/47722989"
+    },
+    {
+      "game": "genshin",
+      "title": "7.3 버전 「이벤트 일정」 전용 월페이퍼 배포 중!",
+      "date": "2026-12-08",
+      "url": "https://www.hoyolab.com/article/47723023"
+    },
+    {
+      "game": "genshin",
+      "title": "7.3 버전 「그녀가 사랑한 세상」 신규 성유물 안내",
+      "date": "2026-12-08",
+      "url": "https://www.hoyolab.com/article/47725768"
+    },
+    {
+      "game": "zzz",
+      "title": "결전의 시간 | 꺼지지 않는 태양의 불꽃",
+      "date": "2026-12-08",
+      "url": "https://www.hoyolab.com/article/47722952"
+    },
+    {
+      "game": "genshin",
       "title": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
       "date": "2026-12-07",
       "url": "https://www.hoyolab.com/article/47710161"
@@ -774,24 +822,6 @@
     },
     {
       "game": "genshin",
-      "title": "7.3 버전 미리보기 토론방! 총 뒤얽힌 인연 500개가 뿌려질 예정이에요~",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47662629"
-    },
-    {
-      "game": "genshin",
-      "title": "원신·티바트 메모리얼 스테이션 오픈!",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47663312"
-    },
-    {
-      "game": "genshin",
-      "title": "원신 | 7.3 버전 PV 「그녀가 사랑한 세상」",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47663783"
-    },
-    {
-      "game": "genshin",
       "title": "원신 | 7.3 버전 「그녀가 사랑한 세상」 이벤트 총정리",
       "date": "2026-12-04",
       "url": "https://www.hoyolab.com/article/47663960"
@@ -819,12 +849,6 @@
       "title": "〈젠레스 존 제로〉 3.4 버전 캐릭터 아이콘",
       "date": "2026-12-04",
       "url": "https://www.hoyolab.com/article/47655485"
-    },
-    {
-      "game": "zzz",
-      "title": "코스튬 [로빈·은하의 리듬] 출시!",
-      "date": "2026-12-03",
-      "url": "https://www.hoyolab.com/article/47646007"
     },
     {
       "game": "zzz",
@@ -969,5 +993,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-08T01:57:41.271Z"
+  "updatedAt": "2026-12-08T18:19:41.271Z"
 }
