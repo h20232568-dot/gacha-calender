@@ -467,6 +467,19 @@
       "sources": [
         "https://www.hoyolab.com/article/47629506"
       ]
+    },
+    {
+      "id": "auto-hsr-broadcast-4.8",
+      "game": "hsr",
+      "type": "broadcast",
+      "title": "4.8 버전 특별 방송",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "time": "20:30",
+      "note": "공식 방송 예고 공지 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47713469"
+      ]
     }
   ],
   "broadcasts": [
@@ -564,13 +577,6 @@
     },
     {
       "game": "genshin",
-      "code": "CRYOARCHONAFS",
-      "reward": "Primogem*100, Hero's Wit*5",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
       "code": "PJ2KEBRAYSRM",
       "reward": "Primogem*60, Adventurer's Experience*5",
       "expires": "",
@@ -587,20 +593,6 @@
       "game": "genshin",
       "code": "QYJWFB784MFL",
       "reward": "Primogem*60, Adventurer's Experience*5",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
-      "code": "THEHEADMAID",
-      "reward": "Primogem*100, Mora*50000",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
-      "code": "THEWORLDSHELOVES",
-      "reward": "Primogem*100, Mystic Enhancement Ore*10",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -745,6 +737,12 @@
       "url": "https://www.hoyolab.com/article/47710157"
     },
     {
+      "game": "hsr",
+      "title": "〈붕괴: 스타레일〉 4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램",
+      "date": "2026-12-07",
+      "url": "https://www.hoyolab.com/article/47713469"
+    },
+    {
       "game": "zzz",
       "title": "「다과회에선 마음껏 털어놓자!」 이벤트 설명",
       "date": "2026-12-07",
@@ -871,12 +869,6 @@
       "url": "https://www.hoyolab.com/article/47559323"
     },
     {
-      "game": "hsr",
-      "title": "「차원 분열」 이벤트: 차원 장신구 기간 한정 2배 드랍",
-      "date": "2026-11-22",
-      "url": "https://www.hoyolab.com/article/47526861"
-    },
-    {
       "game": "wuwa",
       "title": "「아득한 꿈속, 잔잔히 스러진 백합」 3.8 버전 업데이트 내용 안내",
       "date": "2026-11-12",
@@ -977,5 +969,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-07T08:03:53.440Z"
+  "updatedAt": "2026-12-08T01:57:41.271Z"
 }
