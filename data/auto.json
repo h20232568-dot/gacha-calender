@@ -750,6 +750,12 @@
   "news": [
     {
       "game": "genshin",
+      "title": "원신 | 다니카 캐릭터 PV-「폭풍의 바다」",
+      "date": "2026-12-09",
+      "url": "https://www.hoyolab.com/article/47733884"
+    },
+    {
+      "game": "genshin",
       "title": "7.3 버전 「그녀가 사랑한 세상」 신규 무기 안내",
       "date": "2026-12-08",
       "url": "https://www.hoyolab.com/article/47722989"
@@ -819,12 +825,6 @@
       "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
       "date": "2026-12-05",
       "url": "https://www.hoyolab.com/article/47677689"
-    },
-    {
-      "game": "genshin",
-      "title": "원신 | 7.3 버전 「그녀가 사랑한 세상」 이벤트 총정리",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47663960"
     },
     {
       "game": "genshin",
@@ -993,5 +993,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-08T18:19:41.271Z"
+  "updatedAt": "2026-12-09T11:16:22.449Z"
 }
