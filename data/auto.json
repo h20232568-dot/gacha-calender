@@ -601,6 +601,13 @@
     },
     {
       "game": "genshin",
+      "code": "GS73XIABBB",
+      "reward": "Mora*30000, Hero's Wit*3, Mystic Enhancement Ore*5",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
       "code": "PJ2KEBRAYSRM",
       "reward": "Primogem*60, Adventurer's Experience*5",
       "expires": "",
@@ -750,6 +757,30 @@
   "news": [
     {
       "game": "genshin",
+      "title": "원신 | 아나스타샤 캐릭터 PV-「하룻밤의 안식」",
+      "date": "2026-12-10",
+      "url": "https://www.hoyolab.com/article/47743976"
+    },
+    {
+      "game": "hsr",
+      "title": "「기묘한 영역」 이벤트: 터널 유물 기간 한정 2배 드랍",
+      "date": "2026-12-10",
+      "url": "https://www.hoyolab.com/article/47743977"
+    },
+    {
+      "game": "zzz",
+      "title": "G-STAR 2026 현장 만족도 설문조사 안내",
+      "date": "2026-12-10",
+      "url": "https://www.hoyolab.com/article/47746280"
+    },
+    {
+      "game": "zzz",
+      "title": "배경화면 공유 | 태양을 가져온 자 테마 배경화면",
+      "date": "2026-12-10",
+      "url": "https://www.hoyolab.com/article/47746749"
+    },
+    {
+      "game": "genshin",
       "title": "원신 | 다니카 캐릭터 PV-「폭풍의 바다」",
       "date": "2026-12-09",
       "url": "https://www.hoyolab.com/article/47733884"
@@ -827,12 +858,6 @@
       "url": "https://www.hoyolab.com/article/47677689"
     },
     {
-      "game": "genshin",
-      "title": "7.3 버전 이벤트 일정",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47665080"
-    },
-    {
       "game": "hsr",
       "title": "일부 게임 오류 문제 복구 안내",
       "date": "2026-12-04",
@@ -851,18 +876,6 @@
       "url": "https://www.hoyolab.com/article/47655485"
     },
     {
-      "game": "zzz",
-      "title": "코스튬 [태양을 가져온 자·맑은 밤의 여유] 출시!",
-      "date": "2026-12-03",
-      "url": "https://www.hoyolab.com/article/47646126"
-    },
-    {
-      "game": "zzz",
-      "title": "3.4 버전 「기이한 미궁」 콘텐츠 업데이트 소개 (상)",
-      "date": "2026-12-03",
-      "url": "https://www.hoyolab.com/article/47646255"
-    },
-    {
       "game": "hsr",
       "title": "4.7 버전 이벤트 워프 (2)",
       "date": "2026-12-01",
@@ -879,12 +892,6 @@
       "title": "HoYoFair 〈붕괴: 스타레일〉 2026 2차 창작 특별 프로그램 「레드벨벳 프라이데이」",
       "date": "2026-11-27",
       "url": "https://www.hoyolab.com/article/47580005"
-    },
-    {
-      "game": "hsr",
-      "title": "「폼폼 갤러리 | 지금, 뭇별을 웃음으로•1」",
-      "date": "2026-11-25",
-      "url": "https://www.hoyolab.com/article/47558482"
     },
     {
       "game": "hsr",
@@ -993,5 +1000,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-09T11:16:22.449Z"
+  "updatedAt": "2026-12-10T22:37:09.531Z"
 }
