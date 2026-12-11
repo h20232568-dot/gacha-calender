@@ -504,6 +504,18 @@
       "sources": [
         "https://www.hoyolab.com/article/47713469"
       ]
+    },
+    {
+      "id": "auto-wuwa-broadcast-4.0",
+      "game": "wuwa",
+      "type": "broadcast",
+      "title": "4.0 버전 프리뷰 특별 방송",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "note": "방송 직후 게시되는 공식 'Version Preview' 공지 기준 (시각 미표기)",
+      "sources": [
+        "https://wutheringwaves.kurogames.com/en/main/news/detail/5881"
+      ]
     }
   ],
   "broadcasts": [
@@ -536,6 +548,22 @@
       "codes": [],
       "sources": [
         "https://www.hoyolab.com/article/47252183"
+      ]
+    },
+    {
+      "id": "auto-b-hsr-4.8",
+      "game": "hsr",
+      "version": "4.8",
+      "title": "4.8 프리뷰 스페셜 프로그램 정보",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "vod": "",
+      "summary": "〈붕괴: 스타레일〉 4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램이 종료되었습니다. 신규 캐릭터, 신규 필드, 신규 이벤트가 곧 오픈되니 은하열차에 탑승해 새로운 모험 여정을 시작해 보세요!\n프리뷰 스페셜 프로그램 다시 보기:\n프리뷰 스페셜 프로그램 리딤코드:\nHT4DV8SBYFTB\n7SLDDQTSZESF\n4A5DU8BBHXT3",
+      "characters": [],
+      "content": [],
+      "codes": [],
+      "sources": [
+        "https://www.hoyolab.com/article/47758481"
       ]
     },
     {
@@ -629,6 +657,20 @@
     },
     {
       "game": "hsr",
+      "code": "2026HYFXOXO",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "hsr",
+      "code": "4A5DU8BBHXT3",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "hsr",
       "code": "4TKSX77Y58QK",
       "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
       "expires": "",
@@ -644,6 +686,13 @@
     {
       "game": "hsr",
       "code": "7B4VU9SSYEVT",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "hsr",
+      "code": "7SLDDQTSZESF",
       "reward": "",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
@@ -678,6 +727,13 @@
     },
     {
       "game": "hsr",
+      "code": "HT4DV8SBYFTB",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "hsr",
       "code": "IFYOUAREREADINGTHIS",
       "reward": "60 stellar jade and one fuel",
       "expires": "",
@@ -687,6 +743,13 @@
       "game": "hsr",
       "code": "OMEGA",
       "reward": "60 stellar jade and one fuel",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "hsr",
+      "code": "REDVELVETFR1",
+      "reward": "",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -757,15 +820,75 @@
   "news": [
     {
       "game": "genshin",
-      "title": "원신 | 아나스타샤 캐릭터 PV-「하룻밤의 안식」",
-      "date": "2026-12-10",
-      "url": "https://www.hoyolab.com/article/47743976"
+      "title": "하녀장 다니카를 「동요」하게 만든 것은, 놀랍게도…?",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47754103"
+    },
+    {
+      "game": "genshin",
+      "title": "운명은 헤아릴 수 있으매, 기연은 곧 찾아오리니",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47757008"
     },
     {
       "game": "hsr",
-      "title": "「기묘한 영역」 이벤트: 터널 유물 기간 한정 2배 드랍",
+      "title": "무명의 필름 | 테르미누스",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47758731"
+    },
+    {
+      "game": "hsr",
+      "title": "무명의 필름 | 실향객",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47758810"
+    },
+    {
+      "game": "hsr",
+      "title": "무명의 필름 | 베르타 3세",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47758881"
+    },
+    {
+      "game": "hsr",
+      "title": "무명의 필름 | 옵시디언",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47758947"
+    },
+    {
+      "game": "hsr",
+      "title": "무명의 필름 | 현전",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47759010"
+    },
+    {
+      "game": "hsr",
+      "title": "무명의 필름 | 카프카",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47759078"
+    },
+    {
+      "game": "hsr",
+      "title": "무명의 필름 | 반디",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47759133"
+    },
+    {
+      "game": "hsr",
+      "title": "[보상 이벤트] 함께 나누는 무명계 이야기! 새로운 세계 토론 이벤트",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47759282"
+    },
+    {
+      "game": "zzz",
+      "title": "「선발 현상금-구역 순찰」 이벤트 설명",
+      "date": "2026-12-11",
+      "url": "https://www.hoyolab.com/article/47754000"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 아나스타샤 캐릭터 PV-「하룻밤의 안식」",
       "date": "2026-12-10",
-      "url": "https://www.hoyolab.com/article/47743977"
+      "url": "https://www.hoyolab.com/article/47743976"
     },
     {
       "game": "zzz",
@@ -816,28 +939,10 @@
       "url": "https://www.hoyolab.com/article/47710161"
     },
     {
-      "game": "hsr",
-      "title": "무명계 | 종말의 종착점에서, 뭇별이 답하리라.",
-      "date": "2026-12-07",
-      "url": "https://www.hoyolab.com/article/47710157"
-    },
-    {
-      "game": "hsr",
-      "title": "〈붕괴: 스타레일〉 4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램",
-      "date": "2026-12-07",
-      "url": "https://www.hoyolab.com/article/47713469"
-    },
-    {
       "game": "zzz",
       "title": "「다과회에선 마음껏 털어놓자!」 이벤트 설명",
       "date": "2026-12-07",
       "url": "https://www.hoyolab.com/article/47710159"
-    },
-    {
-      "game": "genshin",
-      "title": "캐릭터 스킬 쇼케이스——「부활한 얼음 왕관」·아나스타샤",
-      "date": "2026-12-06",
-      "url": "https://www.hoyolab.com/article/47695382"
     },
     {
       "game": "zzz",
@@ -846,58 +951,16 @@
       "url": "https://www.hoyolab.com/article/47695381"
     },
     {
-      "game": "genshin",
-      "title": "그녀의 「족쇄」, 그녀의 「자애」——아나스타샤의 일화",
-      "date": "2026-12-05",
-      "url": "https://www.hoyolab.com/article/47682678"
-    },
-    {
       "game": "zzz",
       "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
       "date": "2026-12-05",
       "url": "https://www.hoyolab.com/article/47677689"
     },
     {
-      "game": "hsr",
-      "title": "일부 게임 오류 문제 복구 안내",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47654715"
-    },
-    {
-      "game": "zzz",
-      "title": "3.4 버전 「기이한 미궁」 콘텐츠 업데이트 소개 (하)",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47654971"
-    },
-    {
       "game": "zzz",
       "title": "〈젠레스 존 제로〉 3.4 버전 캐릭터 아이콘",
       "date": "2026-12-04",
       "url": "https://www.hoyolab.com/article/47655485"
-    },
-    {
-      "game": "hsr",
-      "title": "4.7 버전 이벤트 워프 (2)",
-      "date": "2026-12-01",
-      "url": "https://www.hoyolab.com/article/47618004"
-    },
-    {
-      "game": "hsr",
-      "title": "「폼폼 갤러리 | 지금, 뭇별을 웃음으로•2」",
-      "date": "2026-11-29",
-      "url": "https://www.hoyolab.com/article/47597060"
-    },
-    {
-      "game": "hsr",
-      "title": "HoYoFair 〈붕괴: 스타레일〉 2026 2차 창작 특별 프로그램 「레드벨벳 프라이데이」",
-      "date": "2026-11-27",
-      "url": "https://www.hoyolab.com/article/47580005"
-    },
-    {
-      "game": "hsr",
-      "title": "4.7 버전 디스코드 퀘스트 종료 예정!",
-      "date": "2026-11-25",
-      "url": "https://www.hoyolab.com/article/47559323"
     },
     {
       "game": "wuwa",
@@ -1000,5 +1063,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-10T22:37:09.531Z"
+  "updatedAt": "2026-12-11T15:00:48.545Z"
 }
