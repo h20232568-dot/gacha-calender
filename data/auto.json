@@ -658,7 +658,7 @@
     {
       "game": "hsr",
       "code": "2026HYFXOXO",
-      "reward": "",
+      "reward": "60 stellar jade",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -749,7 +749,7 @@
     {
       "game": "hsr",
       "code": "REDVELVETFR1",
-      "reward": "",
+      "reward": "60 stellar jade",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -819,6 +819,24 @@
   ],
   "news": [
     {
+      "game": "hsr",
+      "title": "「무명 우주 광상」 | 반디•끝빛",
+      "date": "2026-12-12",
+      "url": "https://www.hoyolab.com/article/47766117"
+    },
+    {
+      "game": "hsr",
+      "title": "「무명 우주 광상」 | 실향객",
+      "date": "2026-12-12",
+      "url": "https://www.hoyolab.com/article/47766653"
+    },
+    {
+      "game": "hsr",
+      "title": "「무명 우주 광상」 | 개척자•종말",
+      "date": "2026-12-12",
+      "url": "https://www.hoyolab.com/article/47767188"
+    },
+    {
       "game": "genshin",
       "title": "하녀장 다니카를 「동요」하게 만든 것은, 놀랍게도…?",
       "date": "2026-12-11",
@@ -829,24 +847,6 @@
       "title": "운명은 헤아릴 수 있으매, 기연은 곧 찾아오리니",
       "date": "2026-12-11",
       "url": "https://www.hoyolab.com/article/47757008"
-    },
-    {
-      "game": "hsr",
-      "title": "무명의 필름 | 테르미누스",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47758731"
-    },
-    {
-      "game": "hsr",
-      "title": "무명의 필름 | 실향객",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47758810"
-    },
-    {
-      "game": "hsr",
-      "title": "무명의 필름 | 베르타 3세",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47758881"
     },
     {
       "game": "hsr",
@@ -1063,5 +1063,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-11T15:00:48.545Z"
+  "updatedAt": "2026-12-12T09:31:23.946Z"
 }
