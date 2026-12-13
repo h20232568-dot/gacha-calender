@@ -664,13 +664,6 @@
     },
     {
       "game": "hsr",
-      "code": "4A5DU8BBHXT3",
-      "reward": "",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
       "code": "4TKSX77Y58QK",
       "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
       "expires": "",
@@ -686,13 +679,6 @@
     {
       "game": "hsr",
       "code": "7B4VU9SSYEVT",
-      "reward": "",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
-      "code": "7SLDDQTSZESF",
       "reward": "",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
@@ -722,13 +708,6 @@
       "game": "hsr",
       "code": "FAREWELL",
       "reward": "60 stellar jade and one fuel",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
-      "code": "HT4DV8SBYFTB",
-      "reward": "",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -1084,5 +1063,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-13T04:22:59.544Z"
+  "updatedAt": "2026-12-13T21:29:39.233Z"
 }
