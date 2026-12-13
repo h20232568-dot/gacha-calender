@@ -762,6 +762,27 @@
     },
     {
       "game": "wuwa",
+      "code": "CHAPTEROFTHEYEAR",
+      "reward": "Astrite*100, Premium Enclosure Tank III*2, Shell Credit*40000",
+      "expires": "2026-12-14T01:00",
+      "source": "wutheringwaves.fandom.com"
+    },
+    {
+      "game": "wuwa",
+      "code": "MECHREADY",
+      "reward": "Astrite*100, Premium Tuner*20, Advanced Sealed Tube*5",
+      "expires": "2026-12-14T01:00",
+      "source": "wutheringwaves.fandom.com"
+    },
+    {
+      "game": "wuwa",
+      "code": "NEWFEDERATION",
+      "reward": "Astrite*100, Premium Resonance Potion*3, Advanced Revival Inhaler*2",
+      "expires": "2026-12-14T01:00",
+      "source": "wutheringwaves.fandom.com"
+    },
+    {
+      "game": "wuwa",
       "code": "WUTHERINGGIFT",
       "reward": "Astrite*50, Premium Resonance Potion*2, Medium Revival Inhaler*2, Medium Energy Bag*2, Shell Credit*10000",
       "expires": "",
@@ -1063,5 +1084,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-12T09:31:23.946Z"
+  "updatedAt": "2026-12-13T04:22:59.544Z"
 }
