@@ -516,6 +516,31 @@
       "sources": [
         "https://wutheringwaves.kurogames.com/en/main/news/detail/5881"
       ]
+    },
+    {
+      "id": "auto-genshin-banner-2026-12-16-2027-01-05",
+      "game": "genshin",
+      "type": "banner",
+      "title": "7.3 1차 픽업: 아나스타샤 · 다니카",
+      "start": "2026-12-16",
+      "end": "2027-01-05",
+      "note": "종료 2027-01-05 19:59 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47788145"
+      ]
+    },
+    {
+      "id": "auto-genshin-version-7.3",
+      "game": "genshin",
+      "type": "version",
+      "title": "7.3 업데이트",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time": "07:00",
+      "note": "점검 시작 시각 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47787792"
+      ]
     }
   ],
   "broadcasts": [
@@ -819,6 +844,60 @@
   ],
   "news": [
     {
+      "game": "genshin",
+      "title": "7.3 버전 업데이트 점검 예고",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47787792"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 캐릭터 트레일러-「아나스타샤: 여명」",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788140"
+    },
+    {
+      "game": "genshin",
+      "title": "「궁정 하녀의 수양」 월드 임무 안내",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788141"
+    },
+    {
+      "game": "genshin",
+      "title": "「그녀가 사랑한 세상」 기간 내 마신 임무 완료 시 추가로 원석, 캐릭터 돌파 소재 등 보상 획득",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788142"
+    },
+    {
+      "game": "genshin",
+      "title": "「일곱 성인의 소환」 수련의 방: 묘수풀이",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788143"
+    },
+    {
+      "game": "genshin",
+      "title": "7.3 버전 이벤트 기원 알림 제1회",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788145"
+    },
+    {
+      "game": "genshin",
+      "title": "「그녀가 사랑한 세상」 7.3 버전 이벤트 알림 제1회",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788213"
+    },
+    {
+      "game": "hsr",
+      "title": "개발자 통신 | 선택한 캐릭터 무료 교환, 콘텐츠 업데이트 예고",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788144"
+    },
+    {
+      "game": "zzz",
+      "title": "「알 수 없는 마음!」 이벤트 설명",
+      "date": "2026-12-14",
+      "url": "https://www.hoyolab.com/article/47788146"
+    },
+    {
       "game": "hsr",
       "title": "「무명 우주 광상」 | 반디•끝빛",
       "date": "2026-12-12",
@@ -838,21 +917,9 @@
     },
     {
       "game": "genshin",
-      "title": "하녀장 다니카를 「동요」하게 만든 것은, 놀랍게도…?",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47754103"
-    },
-    {
-      "game": "genshin",
       "title": "운명은 헤아릴 수 있으매, 기연은 곧 찾아오리니",
       "date": "2026-12-11",
       "url": "https://www.hoyolab.com/article/47757008"
-    },
-    {
-      "game": "hsr",
-      "title": "무명의 필름 | 옵시디언",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47758947"
     },
     {
       "game": "hsr",
@@ -885,12 +952,6 @@
       "url": "https://www.hoyolab.com/article/47754000"
     },
     {
-      "game": "genshin",
-      "title": "원신 | 아나스타샤 캐릭터 PV-「하룻밤의 안식」",
-      "date": "2026-12-10",
-      "url": "https://www.hoyolab.com/article/47743976"
-    },
-    {
       "game": "zzz",
       "title": "G-STAR 2026 현장 만족도 설문조사 안내",
       "date": "2026-12-10",
@@ -903,40 +964,10 @@
       "url": "https://www.hoyolab.com/article/47746749"
     },
     {
-      "game": "genshin",
-      "title": "원신 | 다니카 캐릭터 PV-「폭풍의 바다」",
-      "date": "2026-12-09",
-      "url": "https://www.hoyolab.com/article/47733884"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 「그녀가 사랑한 세상」 신규 무기 안내",
-      "date": "2026-12-08",
-      "url": "https://www.hoyolab.com/article/47722989"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 「이벤트 일정」 전용 월페이퍼 배포 중!",
-      "date": "2026-12-08",
-      "url": "https://www.hoyolab.com/article/47723023"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 「그녀가 사랑한 세상」 신규 성유물 안내",
-      "date": "2026-12-08",
-      "url": "https://www.hoyolab.com/article/47725768"
-    },
-    {
       "game": "zzz",
       "title": "결전의 시간 | 꺼지지 않는 태양의 불꽃",
       "date": "2026-12-08",
       "url": "https://www.hoyolab.com/article/47722952"
-    },
-    {
-      "game": "genshin",
-      "title": "캐릭터 스킬 쇼케이스——「여왕의 그림자」·다니카",
-      "date": "2026-12-07",
-      "url": "https://www.hoyolab.com/article/47710161"
     },
     {
       "game": "zzz",
@@ -955,12 +986,6 @@
       "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
       "date": "2026-12-05",
       "url": "https://www.hoyolab.com/article/47677689"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 3.4 버전 캐릭터 아이콘",
-      "date": "2026-12-04",
-      "url": "https://www.hoyolab.com/article/47655485"
     },
     {
       "game": "wuwa",
@@ -1037,8 +1062,8 @@
   ],
   "cycles": {
     "genshin": {
-      "anchorVersion": "7.2",
-      "anchorDate": "2026-11-04"
+      "anchorVersion": "7.3",
+      "anchorDate": "2026-12-16"
     },
     "hsr": {
       "anchorVersion": "4.7",
@@ -1063,5 +1088,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-13T21:29:39.233Z"
+  "updatedAt": "2026-12-14T13:59:17.989Z"
 }
