@@ -766,27 +766,6 @@
     },
     {
       "game": "wuwa",
-      "code": "CHAPTEROFTHEYEAR",
-      "reward": "Astrite*100, Premium Enclosure Tank III*2, Shell Credit*40000",
-      "expires": "2026-12-14T01:00",
-      "source": "wutheringwaves.fandom.com"
-    },
-    {
-      "game": "wuwa",
-      "code": "MECHREADY",
-      "reward": "Astrite*100, Premium Tuner*20, Advanced Sealed Tube*5",
-      "expires": "2026-12-14T01:00",
-      "source": "wutheringwaves.fandom.com"
-    },
-    {
-      "game": "wuwa",
-      "code": "NEWFEDERATION",
-      "reward": "Astrite*100, Premium Resonance Potion*3, Advanced Revival Inhaler*2",
-      "expires": "2026-12-14T01:00",
-      "source": "wutheringwaves.fandom.com"
-    },
-    {
-      "game": "wuwa",
       "code": "WUTHERINGGIFT",
       "reward": "Astrite*50, Premium Resonance Potion*2, Medium Revival Inhaler*2, Medium Energy Bag*2, Shell Credit*10000",
       "expires": "",
@@ -845,33 +824,51 @@
   "news": [
     {
       "game": "genshin",
-      "title": "7.3 버전 업데이트 점검 예고",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47787792"
+      "title": "원신 | 캐릭터 트레일러-「다니카: 춤추는 닻」",
+      "date": "2026-12-15",
+      "url": "https://www.hoyolab.com/article/47798916"
+    },
+    {
+      "game": "genshin",
+      "title": "신규 별인형 코스튬 「별세계 보물·체스 매치」 출시",
+      "date": "2026-12-15",
+      "url": "https://www.hoyolab.com/article/47800063"
+    },
+    {
+      "game": "genshin",
+      "title": "별인형 코스튬 「별세계 보물·구름빛 전당」 출시",
+      "date": "2026-12-15",
+      "url": "https://www.hoyolab.com/article/47800254"
+    },
+    {
+      "game": "genshin",
+      "title": "「코스튬 선물·용맹」 참여 시 선택형 코스튬 세트 「혹한의 질주」 획득 가능",
+      "date": "2026-12-15",
+      "url": "https://www.hoyolab.com/article/47800507"
+    },
+    {
+      "game": "genshin",
+      "title": "「체스 시즌」 개방 안내",
+      "date": "2026-12-15",
+      "url": "https://www.hoyolab.com/article/47800870"
+    },
+    {
+      "game": "hsr",
+      "title": "「나와 내 뒤에 있는 ……를 찾아낼 거야」",
+      "date": "2026-12-15",
+      "url": "https://www.hoyolab.com/article/47798917"
+    },
+    {
+      "game": "wuwa",
+      "title": "『명조:워더링 웨이브』 iOS, Mac 플랫폼 최소 요구 시스템 버전 조정 안내",
+      "date": "2026-12-15",
+      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5921"
     },
     {
       "game": "genshin",
       "title": "원신 | 캐릭터 트레일러-「아나스타샤: 여명」",
       "date": "2026-12-14",
       "url": "https://www.hoyolab.com/article/47788140"
-    },
-    {
-      "game": "genshin",
-      "title": "「궁정 하녀의 수양」 월드 임무 안내",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788141"
-    },
-    {
-      "game": "genshin",
-      "title": "「그녀가 사랑한 세상」 기간 내 마신 임무 완료 시 추가로 원석, 캐릭터 돌파 소재 등 보상 획득",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788142"
-    },
-    {
-      "game": "genshin",
-      "title": "「일곱 성인의 소환」 수련의 방: 묘수풀이",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788143"
     },
     {
       "game": "genshin",
@@ -914,18 +911,6 @@
       "title": "「무명 우주 광상」 | 개척자•종말",
       "date": "2026-12-12",
       "url": "https://www.hoyolab.com/article/47767188"
-    },
-    {
-      "game": "genshin",
-      "title": "운명은 헤아릴 수 있으매, 기연은 곧 찾아오리니",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47757008"
-    },
-    {
-      "game": "hsr",
-      "title": "무명의 필름 | 현전",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47759010"
     },
     {
       "game": "hsr",
@@ -1037,12 +1022,6 @@
     },
     {
       "game": "wuwa",
-      "title": "[깃털에 실은 만물의 소리] 캐릭터 이벤트 튜닝",
-      "date": "2026-07-09",
-      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5049"
-    },
-    {
-      "game": "wuwa",
       "title": "[아득히 푸른 하늘] 무기 이벤트 튜닝",
       "date": "2026-07-09",
       "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5058"
@@ -1088,5 +1067,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-14T13:59:17.989Z"
+  "updatedAt": "2026-12-15T13:54:04.916Z"
 }
