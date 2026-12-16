@@ -533,7 +533,7 @@
       "id": "auto-genshin-version-7.3",
       "game": "genshin",
       "type": "version",
-      "title": "7.3 업데이트",
+      "title": "7.3 「그녀가 사랑한 세상」 업데이트",
       "start": "2026-12-16",
       "end": "2026-12-16",
       "time": "07:00",
@@ -626,6 +626,13 @@
   "codes": [
     {
       "game": "genshin",
+      "code": "AMONGSNEZHNAYA",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
       "code": "ANASTASYA",
       "reward": "Mora*20000, Hero's Wit*2, Mystic Enhancement Ore*2",
       "expires": "",
@@ -633,22 +640,8 @@
     },
     {
       "game": "genshin",
-      "code": "AZHGG7H2ZQZS",
-      "reward": "Mora*10000, Adventurer's Experience*10, Fine Enhancement Ore*5, Stir-Fried Fish Noodles*5, Jueyun Chili Chicken*5",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
       "code": "BDDXLL2RKD9S",
       "reward": "Primogem*60, Adventurer's Experience*5",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
-      "code": "CDOF4X83H7X2",
-      "reward": "Mora*10000, Adventurer's Experience*10, Fine Enhancement Ore*5, Stir-Fried Fish Noodles*5, Jueyun Chili Chicken*5",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -668,15 +661,15 @@
     },
     {
       "game": "genshin",
-      "code": "POYMANSXF877",
-      "reward": "Primogem*20, Geode of Replication*160",
+      "code": "QYJWFB784MFL",
+      "reward": "Primogem*60, Adventurer's Experience*5",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
     {
       "game": "genshin",
-      "code": "QYJWFB784MFL",
-      "reward": "Primogem*60, Adventurer's Experience*5",
+      "code": "TSARITSASCALLTOARMS",
+      "reward": "",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -824,27 +817,57 @@
   "news": [
     {
       "game": "genshin",
-      "title": "원신 | 캐릭터 트레일러-「다니카: 춤추는 닻」",
-      "date": "2026-12-15",
-      "url": "https://www.hoyolab.com/article/47798916"
+      "title": "「그녀가 사랑한 세상」 7.3 버전 업데이트 안내",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47807626"
     },
     {
       "game": "genshin",
-      "title": "신규 별인형 코스튬 「별세계 보물·체스 매치」 출시",
-      "date": "2026-12-15",
-      "url": "https://www.hoyolab.com/article/47800063"
+      "title": "7.3 버전 「에디터와 별바다 정원」 업데이트 및 개선 사항 안내",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47808673"
     },
     {
       "game": "genshin",
-      "title": "별인형 코스튬 「별세계 보물·구름빛 전당」 출시",
-      "date": "2026-12-15",
-      "url": "https://www.hoyolab.com/article/47800254"
+      "title": "[원석 보상] 아나스타샤 & 다니카 토픽 토론! 참여 시 원석 획득 기회를 드려요!",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47808674"
     },
     {
       "game": "genshin",
-      "title": "「코스튬 선물·용맹」 참여 시 선택형 코스튬 세트 「혹한의 질주」 획득 가능",
-      "date": "2026-12-15",
-      "url": "https://www.hoyolab.com/article/47800507"
+      "title": "7.3 버전 HoYoverse 충전센터 공유 시 원석 획득 기회 증정 이벤트——제1회",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47808675"
+    },
+    {
+      "game": "genshin",
+      "title": "웹이벤트 「겨울이 끝나간다」가 기간 한정으로 오픈됩니다",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47811352"
+    },
+    {
+      "game": "genshin",
+      "title": "「이미지 비교 식별 연구」 이벤트: 틀린 그림 찾기",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47811355"
+    },
+    {
+      "game": "genshin",
+      "title": "신에게 버림받지 않을 신세계를 세우기 위하여",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47811503"
+    },
+    {
+      "game": "hsr",
+      "title": "캐릭터 프리뷰 | 엘렌",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47809826"
+    },
+    {
+      "game": "hsr",
+      "title": "〈붕괴: 스타레일〉 은하탐구생활——「엘렌: 상어 하우스키핑의 끝내주는 마법」",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47811354"
     },
     {
       "game": "genshin",
@@ -863,24 +886,6 @@
       "title": "『명조:워더링 웨이브』 iOS, Mac 플랫폼 최소 요구 시스템 버전 조정 안내",
       "date": "2026-12-15",
       "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5921"
-    },
-    {
-      "game": "genshin",
-      "title": "원신 | 캐릭터 트레일러-「아나스타샤: 여명」",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788140"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 이벤트 기원 알림 제1회",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788145"
-    },
-    {
-      "game": "genshin",
-      "title": "「그녀가 사랑한 세상」 7.3 버전 이벤트 알림 제1회",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788213"
     },
     {
       "game": "hsr",
@@ -911,18 +916,6 @@
       "title": "「무명 우주 광상」 | 개척자•종말",
       "date": "2026-12-12",
       "url": "https://www.hoyolab.com/article/47767188"
-    },
-    {
-      "game": "hsr",
-      "title": "무명의 필름 | 카프카",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47759078"
-    },
-    {
-      "game": "hsr",
-      "title": "무명의 필름 | 반디",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47759133"
     },
     {
       "game": "hsr",
@@ -1067,5 +1060,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-15T13:54:04.916Z"
+  "updatedAt": "2026-12-16T08:31:37.759Z"
 }
