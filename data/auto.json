@@ -627,7 +627,7 @@
     {
       "game": "genshin",
       "code": "AMONGSNEZHNAYA",
-      "reward": "",
+      "reward": "Mora*20000, Hero's Wit*3, Rimecurrant Ice Cream, Mint Jelly",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -669,6 +669,13 @@
     {
       "game": "genshin",
       "code": "TSARITSASCALLTOARMS",
+      "reward": "Primogem*40, Mora*20000, Hero's Wit*3",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
+      "code": "ULBBS93Q1I7R",
       "reward": "",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
@@ -817,9 +824,9 @@
   "news": [
     {
       "game": "genshin",
-      "title": "「그녀가 사랑한 세상」 7.3 버전 업데이트 안내",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47807626"
+      "title": "〈원신〉 7.3 버전 Discord Quest",
+      "date": "2026-12-17",
+      "url": "https://www.hoyolab.com/article/47832778"
     },
     {
       "game": "genshin",
@@ -858,6 +865,12 @@
       "url": "https://www.hoyolab.com/article/47811503"
     },
     {
+      "game": "genshin",
+      "title": "7.3 버전 발견한 오류 & 업데이트 공지",
+      "date": "2026-12-16",
+      "url": "https://www.hoyolab.com/article/47820217"
+    },
+    {
       "game": "hsr",
       "title": "캐릭터 프리뷰 | 엘렌",
       "date": "2026-12-16",
@@ -868,12 +881,6 @@
       "title": "〈붕괴: 스타레일〉 은하탐구생활——「엘렌: 상어 하우스키핑의 끝내주는 마법」",
       "date": "2026-12-16",
       "url": "https://www.hoyolab.com/article/47811354"
-    },
-    {
-      "game": "genshin",
-      "title": "「체스 시즌」 개방 안내",
-      "date": "2026-12-15",
-      "url": "https://www.hoyolab.com/article/47800870"
     },
     {
       "game": "hsr",
@@ -1060,5 +1067,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-16T08:31:37.759Z"
+  "updatedAt": "2026-12-16T21:01:56.639Z"
 }
