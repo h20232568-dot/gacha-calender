@@ -682,13 +682,6 @@
     },
     {
       "game": "hsr",
-      "code": "2026HYFXOXO",
-      "reward": "60 stellar jade",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
       "code": "4TKSX77Y58QK",
       "reward": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
       "expires": "",
@@ -704,7 +697,7 @@
     {
       "game": "hsr",
       "code": "7B4VU9SSYEVT",
-      "reward": "",
+      "reward": "50 stellar jade and 10k credits",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -747,13 +740,6 @@
       "game": "hsr",
       "code": "OMEGA",
       "reward": "60 stellar jade and one fuel",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
-      "code": "REDVELVETFR1",
-      "reward": "60 stellar jade",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -1067,5 +1053,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-17T05:48:39.093Z"
+  "updatedAt": "2026-12-17T22:02:05.971Z"
 }
