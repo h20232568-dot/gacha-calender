@@ -810,6 +810,12 @@
   "news": [
     {
       "game": "genshin",
+      "title": "7.3 버전 천재 칼럼 공모전 개막! 스테이지 후기를 올려서 보상을 노려보세요!",
+      "date": "2026-12-18",
+      "url": "https://www.hoyolab.com/article/47857299"
+    },
+    {
+      "game": "genshin",
       "title": "〈원신〉 7.3 버전 Discord Quest",
       "date": "2026-12-17",
       "url": "https://www.hoyolab.com/article/47832778"
@@ -825,12 +831,6 @@
       "title": "〈붕괴: 스타레일〉 은하탐구생활——「아스트라 야오: 아스트라와 별빛 목소리」",
       "date": "2026-12-17",
       "url": "https://www.hoyolab.com/article/47838673"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 「에디터와 별바다 정원」 업데이트 및 개선 사항 안내",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47808673"
     },
     {
       "game": "genshin",
@@ -1053,5 +1053,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-17T22:02:05.971Z"
+  "updatedAt": "2026-12-18T12:40:53.285Z"
 }
