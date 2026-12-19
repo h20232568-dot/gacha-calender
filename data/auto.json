@@ -676,7 +676,7 @@
     {
       "game": "genshin",
       "code": "ULBBS93Q1I7R",
-      "reward": "",
+      "reward": "Mora*10000, Adventurer's Experience*10, Fine Enhancement Ore*5, Stir-Fried Fish Noodles*5, Jueyun Chili Chicken*5",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -809,6 +809,30 @@
   ],
   "news": [
     {
+      "game": "hsr",
+      "title": "「필름에서 온 여행객」 4.8 버전 한눈에 보기",
+      "date": "2026-12-19",
+      "url": "https://www.hoyolab.com/article/47867192"
+    },
+    {
+      "game": "hsr",
+      "title": "이상 낙원 「아름다움」의 축적 (99/100)",
+      "date": "2026-12-19",
+      "url": "https://www.hoyolab.com/article/47867689"
+    },
+    {
+      "game": "hsr",
+      "title": "4.8 버전 「무명의 공훈」 업데이트",
+      "date": "2026-12-19",
+      "url": "https://www.hoyolab.com/article/47868266"
+    },
+    {
+      "game": "zzz",
+      "title": "아스트라 야오 EP 「십만 번의 고동」 | 젠레스 존 제로",
+      "date": "2026-12-19",
+      "url": "https://www.hoyolab.com/article/47867688"
+    },
+    {
       "game": "genshin",
       "title": "7.3 버전 천재 칼럼 공모전 개막! 스테이지 후기를 올려서 보상을 노려보세요!",
       "date": "2026-12-18",
@@ -893,28 +917,10 @@
       "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5921"
     },
     {
-      "game": "hsr",
-      "title": "개발자 통신 | 선택한 캐릭터 무료 교환, 콘텐츠 업데이트 예고",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788144"
-    },
-    {
       "game": "zzz",
       "title": "「알 수 없는 마음!」 이벤트 설명",
       "date": "2026-12-14",
       "url": "https://www.hoyolab.com/article/47788146"
-    },
-    {
-      "game": "hsr",
-      "title": "「무명 우주 광상」 | 실향객",
-      "date": "2026-12-12",
-      "url": "https://www.hoyolab.com/article/47766653"
-    },
-    {
-      "game": "hsr",
-      "title": "「무명 우주 광상」 | 개척자•종말",
-      "date": "2026-12-12",
-      "url": "https://www.hoyolab.com/article/47767188"
     },
     {
       "game": "zzz",
@@ -951,12 +957,6 @@
       "title": "Fairy 독점 정보 | 「태양을 가져온 자」",
       "date": "2026-12-06",
       "url": "https://www.hoyolab.com/article/47695381"
-    },
-    {
-      "game": "zzz",
-      "title": "태양을 가져온 자 하이라이트 「『태양을 가져온 자』의 이름으로」 | 젠레스 존 제로",
-      "date": "2026-12-05",
-      "url": "https://www.hoyolab.com/article/47677689"
     },
     {
       "game": "wuwa",
@@ -1053,5 +1053,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-18T12:40:53.285Z"
+  "updatedAt": "2026-12-19T05:07:21.922Z"
 }
