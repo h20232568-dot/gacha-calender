@@ -827,6 +827,12 @@
       "url": "https://www.hoyolab.com/article/47881218"
     },
     {
+      "game": "genshin",
+      "title": "「겨울이 끝나간다」 웹이벤트 전용 월페이퍼 배포!",
+      "date": "2026-12-20",
+      "url": "https://www.hoyolab.com/article/47882741"
+    },
+    {
       "game": "hsr",
       "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
       "date": "2026-12-20",
@@ -885,12 +891,6 @@
       "title": "〈붕괴: 스타레일〉 은하탐구생활——「아스트라 야오: 아스트라와 별빛 목소리」",
       "date": "2026-12-17",
       "url": "https://www.hoyolab.com/article/47838673"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 HoYoverse 충전센터 공유 시 원석 획득 기회 증정 이벤트——제1회",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47808675"
     },
     {
       "game": "genshin",
@@ -1065,5 +1065,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-20T04:56:36.655Z"
+  "updatedAt": "2026-12-20T12:09:57.357Z"
 }
