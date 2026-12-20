@@ -541,6 +541,18 @@
       "sources": [
         "https://www.hoyolab.com/article/47787792"
       ]
+    },
+    {
+      "id": "auto-hsr-collab-47881217",
+      "game": "hsr",
+      "type": "collab",
+      "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "note": "공지 게시일 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47881217"
+      ]
     }
   ],
   "broadcasts": [
@@ -809,6 +821,18 @@
   ],
   "news": [
     {
+      "game": "genshin",
+      "title": "「이 사랑은 사실 처음부터 내 것이었어」——얼음 여왕의 기억",
+      "date": "2026-12-20",
+      "url": "https://www.hoyolab.com/article/47881218"
+    },
+    {
+      "game": "hsr",
+      "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
+      "date": "2026-12-20",
+      "url": "https://www.hoyolab.com/article/47881217"
+    },
+    {
       "game": "hsr",
       "title": "「필름에서 온 여행객」 4.8 버전 한눈에 보기",
       "date": "2026-12-19",
@@ -864,12 +888,6 @@
     },
     {
       "game": "genshin",
-      "title": "[원석 보상] 아나스타샤 & 다니카 토픽 토론! 참여 시 원석 획득 기회를 드려요!",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47808674"
-    },
-    {
-      "game": "genshin",
       "title": "7.3 버전 HoYoverse 충전센터 공유 시 원석 획득 기회 증정 이벤트——제1회",
       "date": "2026-12-16",
       "url": "https://www.hoyolab.com/article/47808675"
@@ -909,12 +927,6 @@
       "title": "〈붕괴: 스타레일〉 은하탐구생활——「엘렌: 상어 하우스키핑의 끝내주는 마법」",
       "date": "2026-12-16",
       "url": "https://www.hoyolab.com/article/47811354"
-    },
-    {
-      "game": "hsr",
-      "title": "「나와 내 뒤에 있는 ……를 찾아낼 거야」",
-      "date": "2026-12-15",
-      "url": "https://www.hoyolab.com/article/47798917"
     },
     {
       "game": "wuwa",
@@ -1053,5 +1065,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-19T12:00:11.389Z"
+  "updatedAt": "2026-12-20T04:56:36.655Z"
 }
