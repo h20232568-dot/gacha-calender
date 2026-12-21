@@ -822,6 +822,36 @@
   "news": [
     {
       "game": "genshin",
+      "title": "「지맥 제압전」 이벤트: 혼돈의 지맥을 향한 도전",
+      "date": "2026-12-21",
+      "url": "https://www.hoyolab.com/article/47893012"
+    },
+    {
+      "game": "hsr",
+      "title": "「필름에서 온 여행객」 임무 안내",
+      "date": "2026-12-21",
+      "url": "https://www.hoyolab.com/article/47892678"
+    },
+    {
+      "game": "zzz",
+      "title": "「하늘에서 떨어진 『웅나』」 이벤트 설명",
+      "date": "2026-12-21",
+      "url": "https://www.hoyolab.com/article/47893013"
+    },
+    {
+      "game": "zzz",
+      "title": "「별빛 여정의 약속」 이벤트 설명",
+      "date": "2026-12-21",
+      "url": "https://www.hoyolab.com/article/47893134"
+    },
+    {
+      "game": "zzz",
+      "title": "「볼륨을 최대로 높여!」 이벤트 설명",
+      "date": "2026-12-21",
+      "url": "https://www.hoyolab.com/article/47893246"
+    },
+    {
+      "game": "genshin",
       "title": "「이 사랑은 사실 처음부터 내 것이었어」——얼음 여왕의 기억",
       "date": "2026-12-20",
       "url": "https://www.hoyolab.com/article/47881218"
@@ -894,12 +924,6 @@
     },
     {
       "game": "genshin",
-      "title": "웹이벤트 「겨울이 끝나간다」가 기간 한정으로 오픈됩니다",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47811352"
-    },
-    {
-      "game": "genshin",
       "title": "「이미지 비교 식별 연구」 이벤트: 틀린 그림 찾기",
       "date": "2026-12-16",
       "url": "https://www.hoyolab.com/article/47811355"
@@ -915,12 +939,6 @@
       "title": "7.3 버전 발견한 오류 & 업데이트 공지",
       "date": "2026-12-16",
       "url": "https://www.hoyolab.com/article/47820217"
-    },
-    {
-      "game": "hsr",
-      "title": "캐릭터 프리뷰 | 엘렌",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47809826"
     },
     {
       "game": "hsr",
@@ -948,27 +966,9 @@
     },
     {
       "game": "zzz",
-      "title": "G-STAR 2026 현장 만족도 설문조사 안내",
-      "date": "2026-12-10",
-      "url": "https://www.hoyolab.com/article/47746280"
-    },
-    {
-      "game": "zzz",
       "title": "배경화면 공유 | 태양을 가져온 자 테마 배경화면",
       "date": "2026-12-10",
       "url": "https://www.hoyolab.com/article/47746749"
-    },
-    {
-      "game": "zzz",
-      "title": "결전의 시간 | 꺼지지 않는 태양의 불꽃",
-      "date": "2026-12-08",
-      "url": "https://www.hoyolab.com/article/47722952"
-    },
-    {
-      "game": "zzz",
-      "title": "「다과회에선 마음껏 털어놓자!」 이벤트 설명",
-      "date": "2026-12-07",
-      "url": "https://www.hoyolab.com/article/47710159"
     },
     {
       "game": "wuwa",
@@ -1065,5 +1065,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-20T12:09:57.357Z"
+  "updatedAt": "2026-12-21T05:35:32.285Z"
 }
