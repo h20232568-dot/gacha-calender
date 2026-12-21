@@ -553,6 +553,19 @@
       "sources": [
         "https://www.hoyolab.com/article/47881217"
       ]
+    },
+    {
+      "id": "auto-hsr-version-4.8",
+      "game": "hsr",
+      "type": "version",
+      "title": "4.8 업데이트",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "time": "07:00",
+      "note": "점검 시작 시각 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47893861"
+      ]
     }
   ],
   "broadcasts": [
@@ -833,6 +846,12 @@
       "url": "https://www.hoyolab.com/article/47892678"
     },
     {
+      "game": "hsr",
+      "title": "4.8 버전 업데이트 점검 예고",
+      "date": "2026-12-21",
+      "url": "https://www.hoyolab.com/article/47893861"
+    },
+    {
       "game": "zzz",
       "title": "「하늘에서 떨어진 『웅나』」 이벤트 설명",
       "date": "2026-12-21",
@@ -941,12 +960,6 @@
       "url": "https://www.hoyolab.com/article/47820217"
     },
     {
-      "game": "hsr",
-      "title": "〈붕괴: 스타레일〉 은하탐구생활——「엘렌: 상어 하우스키핑의 끝내주는 마법」",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47811354"
-    },
-    {
       "game": "wuwa",
       "title": "『명조:워더링 웨이브』 iOS, Mac 플랫폼 최소 요구 시스템 버전 조정 안내",
       "date": "2026-12-15",
@@ -1043,8 +1056,8 @@
       "anchorDate": "2026-12-16"
     },
     "hsr": {
-      "anchorVersion": "4.7",
-      "anchorDate": "2026-11-11"
+      "anchorVersion": "4.8",
+      "anchorDate": "2026-12-23"
     },
     "wuwa": {
       "anchorVersion": "3.8",
@@ -1065,5 +1078,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-21T05:35:32.285Z"
+  "updatedAt": "2026-12-21T15:11:55.294Z"
 }
