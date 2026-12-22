@@ -583,7 +583,7 @@
       "id": "auto-hsr-version-4.8",
       "game": "hsr",
       "type": "version",
-      "title": "4.8 업데이트",
+      "title": "4.8 「필름에서 온 여행객」 업데이트",
       "start": "2026-12-23",
       "end": "2026-12-23",
       "time": "07:00",
@@ -746,20 +746,6 @@
     },
     {
       "game": "hsr",
-      "code": "7B4VU9SSYEVT",
-      "reward": "50 stellar jade and 10k credits",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
-      "code": "AEONAHA",
-      "reward": "",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "hsr",
       "code": "CREATIONNYMPH",
       "reward": "60 stellar jade and one fuel",
       "expires": "",
@@ -859,6 +845,12 @@
   ],
   "news": [
     {
+      "game": "hsr",
+      "title": "4.8 버전 「필름에서 온 여행객」 버전 업데이트 안내",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47911800"
+    },
+    {
       "game": "genshin",
       "title": "속세를 떠도는 노래",
       "date": "2026-12-22",
@@ -941,12 +933,6 @@
       "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
       "date": "2026-12-20",
       "url": "https://www.hoyolab.com/article/47881217"
-    },
-    {
-      "game": "hsr",
-      "title": "「필름에서 온 여행객」 4.8 버전 한눈에 보기",
-      "date": "2026-12-19",
-      "url": "https://www.hoyolab.com/article/47867192"
     },
     {
       "game": "hsr",
@@ -1103,5 +1089,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-22T13:57:21.751Z"
+  "updatedAt": "2026-12-22T23:03:16.566Z"
 }
