@@ -555,6 +555,31 @@
       ]
     },
     {
+      "id": "auto-wuwa-version-4.0",
+      "game": "wuwa",
+      "type": "version",
+      "title": "4.0 「저물어 가는 고향, 아물지 않은 상처」 업데이트",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "time": "05:00",
+      "note": "점검 시작 시각 (KST)",
+      "sources": [
+        "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066"
+      ]
+    },
+    {
+      "id": "auto-hsr-banner-2026-12-23-2027-02-01",
+      "game": "hsr",
+      "type": "banner",
+      "title": "4.8 1차 픽업: 엘렌 · 아스트라 야오 · 로빈•서머레토",
+      "start": "2026-12-23",
+      "end": "2027-02-01",
+      "note": "종료 2027-02-01 04:59 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47904098"
+      ]
+    },
+    {
       "id": "auto-hsr-version-4.8",
       "game": "hsr",
       "type": "version",
@@ -835,6 +860,36 @@
   "news": [
     {
       "game": "genshin",
+      "title": "속세를 떠도는 노래",
+      "date": "2026-12-22",
+      "url": "https://www.hoyolab.com/article/47903316"
+    },
+    {
+      "game": "genshin",
+      "title": "귤중지락",
+      "date": "2026-12-22",
+      "url": "https://www.hoyolab.com/article/47905815"
+    },
+    {
+      "game": "hsr",
+      "title": "이상 낙원 유람기",
+      "date": "2026-12-22",
+      "url": "https://www.hoyolab.com/article/47903289"
+    },
+    {
+      "game": "hsr",
+      "title": "4.8 버전 이벤트 워프 (1)",
+      "date": "2026-12-22",
+      "url": "https://www.hoyolab.com/article/47904098"
+    },
+    {
+      "game": "wuwa",
+      "title": "「저물어 가는 고향, 아물지 않은 상처」 4.0 버전 업데이트 내용 안내",
+      "date": "2026-12-22",
+      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066"
+    },
+    {
+      "game": "genshin",
       "title": "「지맥 제압전」 이벤트: 혼돈의 지맥을 향한 도전",
       "date": "2026-12-21",
       "url": "https://www.hoyolab.com/article/47893012"
@@ -930,30 +985,6 @@
       "url": "https://www.hoyolab.com/article/47832778"
     },
     {
-      "game": "hsr",
-      "title": "캐릭터 프리뷰 | 아스트라 야오",
-      "date": "2026-12-17",
-      "url": "https://www.hoyolab.com/article/47838044"
-    },
-    {
-      "game": "hsr",
-      "title": "〈붕괴: 스타레일〉 은하탐구생활——「아스트라 야오: 아스트라와 별빛 목소리」",
-      "date": "2026-12-17",
-      "url": "https://www.hoyolab.com/article/47838673"
-    },
-    {
-      "game": "genshin",
-      "title": "「이미지 비교 식별 연구」 이벤트: 틀린 그림 찾기",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47811355"
-    },
-    {
-      "game": "genshin",
-      "title": "신에게 버림받지 않을 신세계를 세우기 위하여",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47811503"
-    },
-    {
       "game": "genshin",
       "title": "7.3 버전 발견한 오류 & 업데이트 공지",
       "date": "2026-12-16",
@@ -1033,12 +1064,6 @@
     },
     {
       "game": "wuwa",
-      "title": "[아득히 푸른 하늘] 무기 이벤트 튜닝",
-      "date": "2026-07-09",
-      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5058"
-    },
-    {
-      "game": "wuwa",
       "title": "[여정이 남긴 울림] 여정이 남긴 캐릭터 튜닝",
       "date": "2026-07-09",
       "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5069"
@@ -1060,8 +1085,8 @@
       "anchorDate": "2026-12-23"
     },
     "wuwa": {
-      "anchorVersion": "3.8",
-      "anchorDate": "2026-11-12"
+      "anchorVersion": "4.0",
+      "anchorDate": "2026-12-22"
     }
   },
   "wuwaNames": {
@@ -1078,5 +1103,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-21T15:11:55.294Z"
+  "updatedAt": "2026-12-22T13:57:21.751Z"
 }
