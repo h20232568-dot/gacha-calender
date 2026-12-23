@@ -580,6 +580,30 @@
       ]
     },
     {
+      "id": "auto-hsr-collab-47912836",
+      "game": "hsr",
+      "type": "collab",
+      "title": "[성옥 보상] 〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 토론에 참여하고 성옥 받자",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "note": "공지 게시일 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47912836"
+      ]
+    },
+    {
+      "id": "auto-hsr-collab-47913650",
+      "game": "hsr",
+      "type": "collab",
+      "title": "[보상 이벤트] 〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 공략 토론 이벤트",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "note": "공지 게시일 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47913650"
+      ]
+    },
+    {
       "id": "auto-hsr-version-4.8",
       "game": "hsr",
       "type": "version",
@@ -851,6 +875,36 @@
       "url": "https://www.hoyolab.com/article/47911800"
     },
     {
+      "game": "hsr",
+      "title": "[성옥 보상] 〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 토론에 참여하고 성옥 받자",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47912836"
+    },
+    {
+      "game": "hsr",
+      "title": "내가 추천하는 은하 관광 코스🎡",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47913275"
+    },
+    {
+      "game": "hsr",
+      "title": "[보상 이벤트] 〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 공략 토론 이벤트",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47913650"
+    },
+    {
+      "game": "zzz",
+      "title": "생일 축하해, 벤 | 결산하기 좋은 날",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47913651"
+    },
+    {
+      "game": "zzz",
+      "title": "생일 축하해, 프로미아 | 뭐니 뭐니 해도",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47913801"
+    },
+    {
       "game": "genshin",
       "title": "속세를 떠도는 노래",
       "date": "2026-12-22",
@@ -929,24 +983,6 @@
       "url": "https://www.hoyolab.com/article/47882741"
     },
     {
-      "game": "hsr",
-      "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
-      "date": "2026-12-20",
-      "url": "https://www.hoyolab.com/article/47881217"
-    },
-    {
-      "game": "hsr",
-      "title": "이상 낙원 「아름다움」의 축적 (99/100)",
-      "date": "2026-12-19",
-      "url": "https://www.hoyolab.com/article/47867689"
-    },
-    {
-      "game": "hsr",
-      "title": "4.8 버전 「무명의 공훈」 업데이트",
-      "date": "2026-12-19",
-      "url": "https://www.hoyolab.com/article/47868266"
-    },
-    {
       "game": "zzz",
       "title": "아스트라 야오 EP 「십만 번의 고동」 | 젠레스 존 제로",
       "date": "2026-12-19",
@@ -987,18 +1023,6 @@
       "title": "「알 수 없는 마음!」 이벤트 설명",
       "date": "2026-12-14",
       "url": "https://www.hoyolab.com/article/47788146"
-    },
-    {
-      "game": "zzz",
-      "title": "「선발 현상금-구역 순찰」 이벤트 설명",
-      "date": "2026-12-11",
-      "url": "https://www.hoyolab.com/article/47754000"
-    },
-    {
-      "game": "zzz",
-      "title": "배경화면 공유 | 태양을 가져온 자 테마 배경화면",
-      "date": "2026-12-10",
-      "url": "https://www.hoyolab.com/article/47746749"
     },
     {
       "game": "wuwa",
@@ -1089,5 +1113,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-22T23:03:16.566Z"
+  "updatedAt": "2026-12-23T05:57:52.821Z"
 }
