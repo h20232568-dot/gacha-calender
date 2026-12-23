@@ -823,6 +823,13 @@
       "source": "hoyo-codes.seria.moe"
     },
     {
+      "game": "hsr",
+      "code": "STARRAILZZZERO",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
       "game": "wuwa",
       "code": "WUTHERINGGIFT",
       "reward": "Astrite*50, Premium Resonance Potion*2, Medium Revival Inhaler*2, Medium Energy Bag*2, Shell Credit*10000",
@@ -1125,5 +1132,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-23T13:44:29.496Z"
+  "updatedAt": "2026-12-23T22:54:22.743Z"
 }
