@@ -615,6 +615,18 @@
       "sources": [
         "https://www.hoyolab.com/article/47893861"
       ]
+    },
+    {
+      "id": "auto-zzz-collab-47918093",
+      "game": "zzz",
+      "type": "collab",
+      "title": "[〈젠레스 존 제로〉×〈붕괴: 스타레일〉 콜라보] Discord 특별 이벤트 진행 중!",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "note": "공지 게시일 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47918093"
+      ]
     }
   ],
   "broadcasts": [
@@ -893,6 +905,18 @@
       "url": "https://www.hoyolab.com/article/47913650"
     },
     {
+      "game": "hsr",
+      "title": "디스코드 「계정 연동 출석체크 이벤트」 알림",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47914862"
+    },
+    {
+      "game": "hsr",
+      "title": "「은하 워프 프로젝트」 테스트 모집 알림",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47915375"
+    },
+    {
       "game": "zzz",
       "title": "생일 축하해, 벤 | 결산하기 좋은 날",
       "date": "2026-12-23",
@@ -903,6 +927,12 @@
       "title": "생일 축하해, 프로미아 | 뭐니 뭐니 해도",
       "date": "2026-12-23",
       "url": "https://www.hoyolab.com/article/47913801"
+    },
+    {
+      "game": "zzz",
+      "title": "[〈젠레스 존 제로〉×〈붕괴: 스타레일〉 콜라보] Discord 특별 이벤트 진행 중!",
+      "date": "2026-12-23",
+      "url": "https://www.hoyolab.com/article/47918093"
     },
     {
       "game": "genshin",
@@ -939,18 +969,6 @@
       "title": "「지맥 제압전」 이벤트: 혼돈의 지맥을 향한 도전",
       "date": "2026-12-21",
       "url": "https://www.hoyolab.com/article/47893012"
-    },
-    {
-      "game": "hsr",
-      "title": "「필름에서 온 여행객」 임무 안내",
-      "date": "2026-12-21",
-      "url": "https://www.hoyolab.com/article/47892678"
-    },
-    {
-      "game": "hsr",
-      "title": "4.8 버전 업데이트 점검 예고",
-      "date": "2026-12-21",
-      "url": "https://www.hoyolab.com/article/47893861"
     },
     {
       "game": "zzz",
@@ -1017,12 +1035,6 @@
       "title": "『명조:워더링 웨이브』 iOS, Mac 플랫폼 최소 요구 시스템 버전 조정 안내",
       "date": "2026-12-15",
       "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5921"
-    },
-    {
-      "game": "zzz",
-      "title": "「알 수 없는 마음!」 이벤트 설명",
-      "date": "2026-12-14",
-      "url": "https://www.hoyolab.com/article/47788146"
     },
     {
       "game": "wuwa",
@@ -1113,5 +1125,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-23T05:57:52.821Z"
+  "updatedAt": "2026-12-23T13:44:29.496Z"
 }
