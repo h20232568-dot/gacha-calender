@@ -906,6 +906,12 @@
       "url": "https://www.hoyolab.com/article/47927320"
     },
     {
+      "game": "hsr",
+      "title": "「별하늘 극장 4」 이벤트 OST 정식 출시",
+      "date": "2026-12-24",
+      "url": "https://www.hoyolab.com/article/47928233"
+    },
+    {
       "game": "zzz",
       "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 태양을 가져온 자 편",
       "date": "2026-12-24",
@@ -918,10 +924,10 @@
       "url": "https://www.hoyolab.com/article/47927319"
     },
     {
-      "game": "hsr",
-      "title": "4.8 버전 「필름에서 온 여행객」 버전 업데이트 안내",
-      "date": "2026-12-23",
-      "url": "https://www.hoyolab.com/article/47911800"
+      "game": "zzz",
+      "title": "다가오는 연말 | 화려한 조명 뒤에서",
+      "date": "2026-12-24",
+      "url": "https://www.hoyolab.com/article/47930226"
     },
     {
       "game": "hsr",
@@ -994,12 +1000,6 @@
       "title": "「지맥 제압전」 이벤트: 혼돈의 지맥을 향한 도전",
       "date": "2026-12-21",
       "url": "https://www.hoyolab.com/article/47893012"
-    },
-    {
-      "game": "zzz",
-      "title": "「하늘에서 떨어진 『웅나』」 이벤트 설명",
-      "date": "2026-12-21",
-      "url": "https://www.hoyolab.com/article/47893013"
     },
     {
       "game": "zzz",
@@ -1132,5 +1132,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-24T05:59:57.512Z"
+  "updatedAt": "2026-12-24T13:49:14.023Z"
 }
