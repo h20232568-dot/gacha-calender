@@ -775,6 +775,13 @@
     },
     {
       "game": "hsr",
+      "code": "5A5VAMGNBAV3",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "hsr",
       "code": "5S6ZHRWTDNJB",
       "reward": "60 stellar jade",
       "expires": "",
@@ -888,6 +895,12 @@
   ],
   "news": [
     {
+      "game": "hsr",
+      "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
+      "date": "2026-12-25",
+      "url": "https://www.hoyolab.com/article/47933869"
+    },
+    {
       "game": "genshin",
       "title": "훌륭한 메이드가 되려면 끊임없는 수양은 필수!",
       "date": "2026-12-24",
@@ -928,12 +941,6 @@
       "title": "다가오는 연말 | 화려한 조명 뒤에서",
       "date": "2026-12-24",
       "url": "https://www.hoyolab.com/article/47930226"
-    },
-    {
-      "game": "hsr",
-      "title": "[성옥 보상] 〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 토론에 참여하고 성옥 받자",
-      "date": "2026-12-23",
-      "url": "https://www.hoyolab.com/article/47912836"
     },
     {
       "game": "hsr",
@@ -1132,5 +1139,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-24T13:49:14.023Z"
+  "updatedAt": "2026-12-24T22:51:23.293Z"
 }
