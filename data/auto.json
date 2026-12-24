@@ -888,6 +888,36 @@
   ],
   "news": [
     {
+      "game": "genshin",
+      "title": "훌륭한 메이드가 되려면 끊임없는 수양은 필수!",
+      "date": "2026-12-24",
+      "url": "https://www.hoyolab.com/article/47927318"
+    },
+    {
+      "game": "hsr",
+      "title": "아스트로폴리스에 온 걸 환영해 | 이상 사물 수용 수칙",
+      "date": "2026-12-24",
+      "url": "https://www.hoyolab.com/article/47926825"
+    },
+    {
+      "game": "hsr",
+      "title": "홀리데이 축복 릴레이: 댓글로 따뜻한 마음을 전하고, 축하 카드를 작성해 선물 받자",
+      "date": "2026-12-24",
+      "url": "https://www.hoyolab.com/article/47927320"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 태양을 가져온 자 편",
+      "date": "2026-12-24",
+      "url": "https://www.hoyolab.com/article/47926451"
+    },
+    {
+      "game": "zzz",
+      "title": "[🎁보상 이벤트] 2026 젠레스 네 컷",
+      "date": "2026-12-24",
+      "url": "https://www.hoyolab.com/article/47927319"
+    },
+    {
       "game": "hsr",
       "title": "4.8 버전 「필름에서 온 여행객」 버전 업데이트 안내",
       "date": "2026-12-23",
@@ -954,18 +984,6 @@
       "url": "https://www.hoyolab.com/article/47905815"
     },
     {
-      "game": "hsr",
-      "title": "이상 낙원 유람기",
-      "date": "2026-12-22",
-      "url": "https://www.hoyolab.com/article/47903289"
-    },
-    {
-      "game": "hsr",
-      "title": "4.8 버전 이벤트 워프 (1)",
-      "date": "2026-12-22",
-      "url": "https://www.hoyolab.com/article/47904098"
-    },
-    {
       "game": "wuwa",
       "title": "「저물어 가는 고향, 아물지 않은 상처」 4.0 버전 업데이트 내용 안내",
       "date": "2026-12-22",
@@ -1008,18 +1026,6 @@
       "url": "https://www.hoyolab.com/article/47882741"
     },
     {
-      "game": "zzz",
-      "title": "아스트라 야오 EP 「십만 번의 고동」 | 젠레스 존 제로",
-      "date": "2026-12-19",
-      "url": "https://www.hoyolab.com/article/47867688"
-    },
-    {
-      "game": "zzz",
-      "title": "🎁젠레스 존 제로×붕괴: 스타레일 특별한 1프레임",
-      "date": "2026-12-19",
-      "url": "https://www.hoyolab.com/article/47871431"
-    },
-    {
       "game": "genshin",
       "title": "7.3 버전 천재 칼럼 공모전 개막! 스테이지 후기를 올려서 보상을 노려보세요!",
       "date": "2026-12-18",
@@ -1030,12 +1036,6 @@
       "title": "〈원신〉 7.3 버전 Discord Quest",
       "date": "2026-12-17",
       "url": "https://www.hoyolab.com/article/47832778"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 발견한 오류 & 업데이트 공지",
-      "date": "2026-12-16",
-      "url": "https://www.hoyolab.com/article/47820217"
     },
     {
       "game": "wuwa",
@@ -1132,5 +1132,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-23T22:54:22.743Z"
+  "updatedAt": "2026-12-24T05:59:57.512Z"
 }
