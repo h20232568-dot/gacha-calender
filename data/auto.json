@@ -627,6 +627,19 @@
       "sources": [
         "https://www.hoyolab.com/article/47918093"
       ]
+    },
+    {
+      "id": "auto-zzz-broadcast-3.5",
+      "game": "zzz",
+      "type": "broadcast",
+      "title": "3.5 버전 특별 방송",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "time": "20:30",
+      "note": "공식 방송 예고 공지 기준",
+      "sources": [
+        "https://www.hoyolab.com/article/47938925"
+      ]
     }
   ],
   "broadcasts": [
@@ -735,6 +748,13 @@
       "game": "genshin",
       "code": "GS73XIABBB",
       "reward": "Mora*30000, Hero's Wit*3, Mystic Enhancement Ore*5",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
+      "code": "IVYY41SS212I",
+      "reward": "",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -901,6 +921,18 @@
       "url": "https://www.hoyolab.com/article/47933869"
     },
     {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 세베리안 편",
+      "date": "2026-12-25",
+      "url": "https://www.hoyolab.com/article/47938015"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 3.5 버전 「우리들의 시대에」 특별 방송 예고",
+      "date": "2026-12-25",
+      "url": "https://www.hoyolab.com/article/47938925"
+    },
+    {
       "game": "genshin",
       "title": "훌륭한 메이드가 되려면 끊임없는 수양은 필수!",
       "date": "2026-12-24",
@@ -1007,18 +1039,6 @@
       "title": "「지맥 제압전」 이벤트: 혼돈의 지맥을 향한 도전",
       "date": "2026-12-21",
       "url": "https://www.hoyolab.com/article/47893012"
-    },
-    {
-      "game": "zzz",
-      "title": "「별빛 여정의 약속」 이벤트 설명",
-      "date": "2026-12-21",
-      "url": "https://www.hoyolab.com/article/47893134"
-    },
-    {
-      "game": "zzz",
-      "title": "「볼륨을 최대로 높여!」 이벤트 설명",
-      "date": "2026-12-21",
-      "url": "https://www.hoyolab.com/article/47893246"
     },
     {
       "game": "genshin",
@@ -1139,5 +1159,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-24T22:51:23.293Z"
+  "updatedAt": "2026-12-25T05:56:53.424Z"
 }
