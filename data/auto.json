@@ -915,6 +915,36 @@
   ],
   "news": [
     {
+      "game": "genshin",
+      "title": "전망: 계속되는 여정",
+      "date": "2026-12-26",
+      "url": "https://www.hoyolab.com/article/47950053"
+    },
+    {
+      "game": "hsr",
+      "title": "개척 수기 | 무명계로 향하기 전",
+      "date": "2026-12-26",
+      "url": "https://www.hoyolab.com/article/47950055"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 카프카 편",
+      "date": "2026-12-26",
+      "url": "https://www.hoyolab.com/article/47949351"
+    },
+    {
+      "game": "zzz",
+      "title": "〈리두 투어·Vlog 버전〉",
+      "date": "2026-12-26",
+      "url": "https://www.hoyolab.com/article/47950054"
+    },
+    {
+      "game": "zzz",
+      "title": "에이전트 미수록 영상 | 카프카 편",
+      "date": "2026-12-26",
+      "url": "https://www.hoyolab.com/article/47950272"
+    },
+    {
       "game": "hsr",
       "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
       "date": "2026-12-25",
@@ -970,27 +1000,9 @@
     },
     {
       "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 태양을 가져온 자 편",
-      "date": "2026-12-24",
-      "url": "https://www.hoyolab.com/article/47926451"
-    },
-    {
-      "game": "zzz",
-      "title": "[🎁보상 이벤트] 2026 젠레스 네 컷",
-      "date": "2026-12-24",
-      "url": "https://www.hoyolab.com/article/47927319"
-    },
-    {
-      "game": "zzz",
       "title": "다가오는 연말 | 화려한 조명 뒤에서",
       "date": "2026-12-24",
       "url": "https://www.hoyolab.com/article/47930226"
-    },
-    {
-      "game": "hsr",
-      "title": "내가 추천하는 은하 관광 코스🎡",
-      "date": "2026-12-23",
-      "url": "https://www.hoyolab.com/article/47913275"
     },
     {
       "game": "hsr",
@@ -1009,12 +1021,6 @@
       "title": "「은하 워프 프로젝트」 테스트 모집 알림",
       "date": "2026-12-23",
       "url": "https://www.hoyolab.com/article/47915375"
-    },
-    {
-      "game": "zzz",
-      "title": "[〈젠레스 존 제로〉×〈붕괴: 스타레일〉 콜라보] Discord 특별 이벤트 진행 중!",
-      "date": "2026-12-23",
-      "url": "https://www.hoyolab.com/article/47918093"
     },
     {
       "game": "genshin",
@@ -1057,12 +1063,6 @@
       "title": "7.3 버전 천재 칼럼 공모전 개막! 스테이지 후기를 올려서 보상을 노려보세요!",
       "date": "2026-12-18",
       "url": "https://www.hoyolab.com/article/47857299"
-    },
-    {
-      "game": "genshin",
-      "title": "〈원신〉 7.3 버전 Discord Quest",
-      "date": "2026-12-17",
-      "url": "https://www.hoyolab.com/article/47832778"
     },
     {
       "game": "wuwa",
@@ -1159,5 +1159,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-25T13:42:22.849Z"
+  "updatedAt": "2026-12-26T05:50:06.948Z"
 }
