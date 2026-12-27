@@ -893,6 +893,13 @@
     },
     {
       "game": "zzz",
+      "code": "SEASUNBRINGER",
+      "reward": "",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "zzz",
       "code": "ZENLESSGIFT",
       "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
       "expires": "",
@@ -939,6 +946,12 @@
       "url": "https://www.hoyolab.com/article/47959675"
     },
     {
+      "game": "zzz",
+      "title": "판매 불가 영상 | 카프카",
+      "date": "2026-12-27",
+      "url": "https://www.hoyolab.com/article/47961979"
+    },
+    {
       "game": "genshin",
       "title": "전망: 계속되는 여정",
       "date": "2026-12-26",
@@ -973,12 +986,6 @@
       "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
       "date": "2026-12-25",
       "url": "https://www.hoyolab.com/article/47933869"
-    },
-    {
-      "game": "zzz",
-      "title": "긴 나날의 끝자락 | 영상 파일 기록 공유",
-      "date": "2026-12-25",
-      "url": "https://www.hoyolab.com/article/47942054"
     },
     {
       "game": "zzz",
@@ -1159,5 +1166,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-27T05:41:17.768Z"
+  "updatedAt": "2026-12-27T13:11:53.802Z"
 }
