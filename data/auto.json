@@ -916,6 +916,30 @@
   "news": [
     {
       "game": "genshin",
+      "title": "「따뜻한 겨울의 놀이공원」 임무를 완료하고 겨울 한정 선물 받아 가세요",
+      "date": "2026-12-27",
+      "url": "https://www.hoyolab.com/article/47959592"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 로빈 편",
+      "date": "2026-12-27",
+      "url": "https://www.hoyolab.com/article/47958876"
+    },
+    {
+      "game": "zzz",
+      "title": "Random Play | 홀로그램 훈련 - 카프카",
+      "date": "2026-12-27",
+      "url": "https://www.hoyolab.com/article/47959591"
+    },
+    {
+      "game": "zzz",
+      "title": "생일 축하해, 라이터 | 언빌리버블, 건배!",
+      "date": "2026-12-27",
+      "url": "https://www.hoyolab.com/article/47959675"
+    },
+    {
+      "game": "genshin",
       "title": "전망: 계속되는 여정",
       "date": "2026-12-26",
       "url": "https://www.hoyolab.com/article/47950053"
@@ -952,18 +976,6 @@
     },
     {
       "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 세베리안 편",
-      "date": "2026-12-25",
-      "url": "https://www.hoyolab.com/article/47938015"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 3.5 버전 「우리들의 시대에」 특별 방송 예고",
-      "date": "2026-12-25",
-      "url": "https://www.hoyolab.com/article/47938925"
-    },
-    {
-      "game": "zzz",
       "title": "긴 나날의 끝자락 | 영상 파일 기록 공유",
       "date": "2026-12-25",
       "url": "https://www.hoyolab.com/article/47942054"
@@ -997,12 +1009,6 @@
       "title": "「별하늘 극장 4」 이벤트 OST 정식 출시",
       "date": "2026-12-24",
       "url": "https://www.hoyolab.com/article/47928233"
-    },
-    {
-      "game": "zzz",
-      "title": "다가오는 연말 | 화려한 조명 뒤에서",
-      "date": "2026-12-24",
-      "url": "https://www.hoyolab.com/article/47930226"
     },
     {
       "game": "hsr",
@@ -1057,12 +1063,6 @@
       "title": "「겨울이 끝나간다」 웹이벤트 전용 월페이퍼 배포!",
       "date": "2026-12-20",
       "url": "https://www.hoyolab.com/article/47882741"
-    },
-    {
-      "game": "genshin",
-      "title": "7.3 버전 천재 칼럼 공모전 개막! 스테이지 후기를 올려서 보상을 노려보세요!",
-      "date": "2026-12-18",
-      "url": "https://www.hoyolab.com/article/47857299"
     },
     {
       "game": "wuwa",
@@ -1159,5 +1159,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-26T05:50:06.948Z"
+  "updatedAt": "2026-12-27T05:41:17.768Z"
 }
