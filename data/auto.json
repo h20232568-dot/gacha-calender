@@ -753,6 +753,13 @@
     },
     {
       "game": "genshin",
+      "code": "HAPPYNEWYEAR",
+      "reward": "Mora*20000, Grace of Everwinter*1, Hero's Wit*3, Order of the Morning*1, Hoarfrost Soup*1, Iridescent Aria*1, \"Energy-Replenishing Meal\"*1",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "genshin",
       "code": "IVYY41SS212I",
       "reward": "",
       "expires": "",
@@ -922,6 +929,24 @@
   ],
   "news": [
     {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 클라렛 편",
+      "date": "2026-12-28",
+      "url": "https://www.hoyolab.com/article/47968576"
+    },
+    {
+      "game": "zzz",
+      "title": "카프카 캐릭터 플레이 「거미줄을 찾아서」 | 젠레스 존 제로",
+      "date": "2026-12-28",
+      "url": "https://www.hoyolab.com/article/47969320"
+    },
+    {
+      "game": "zzz",
+      "title": "에이전트 메커니즘 소개 | 카프카 편",
+      "date": "2026-12-28",
+      "url": "https://www.hoyolab.com/article/47969531"
+    },
+    {
       "game": "genshin",
       "title": "「따뜻한 겨울의 놀이공원」 임무를 완료하고 겨울 한정 선물 받아 가세요",
       "date": "2026-12-27",
@@ -965,18 +990,6 @@
     },
     {
       "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 카프카 편",
-      "date": "2026-12-26",
-      "url": "https://www.hoyolab.com/article/47949351"
-    },
-    {
-      "game": "zzz",
-      "title": "〈리두 투어·Vlog 버전〉",
-      "date": "2026-12-26",
-      "url": "https://www.hoyolab.com/article/47950054"
-    },
-    {
-      "game": "zzz",
       "title": "에이전트 미수록 영상 | 카프카 편",
       "date": "2026-12-26",
       "url": "https://www.hoyolab.com/article/47950272"
@@ -986,12 +999,6 @@
       "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
       "date": "2026-12-25",
       "url": "https://www.hoyolab.com/article/47933869"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 공식 Discord 글로벌 멤버 100만 돌파!",
-      "date": "2026-12-25",
-      "url": "https://www.hoyolab.com/article/47942553"
     },
     {
       "game": "genshin",
@@ -1166,5 +1173,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-27T22:14:34.473Z"
+  "updatedAt": "2026-12-28T06:23:01.528Z"
 }
