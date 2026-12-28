@@ -929,6 +929,12 @@
   ],
   "news": [
     {
+      "game": "hsr",
+      "title": "「은하열차 공략 가이드」 웹 페이지 업데이트, 4.8 버전 공략 공모 이벤트 절찬리 진행 중!",
+      "date": "2026-12-28",
+      "url": "https://www.hoyolab.com/article/47972807"
+    },
+    {
       "game": "zzz",
       "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 클라렛 편",
       "date": "2026-12-28",
@@ -947,16 +953,22 @@
       "url": "https://www.hoyolab.com/article/47969531"
     },
     {
+      "game": "zzz",
+      "title": "「거미가 남긴 악장」 W-엔진 프리뷰 영상",
+      "date": "2026-12-28",
+      "url": "https://www.hoyolab.com/article/47971839"
+    },
+    {
+      "game": "zzz",
+      "title": "배경화면 공유 | 로빈&카프카 테마 배경화면",
+      "date": "2026-12-28",
+      "url": "https://www.hoyolab.com/article/47971953"
+    },
+    {
       "game": "genshin",
       "title": "「따뜻한 겨울의 놀이공원」 임무를 완료하고 겨울 한정 선물 받아 가세요",
       "date": "2026-12-27",
       "url": "https://www.hoyolab.com/article/47959592"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 로빈 편",
-      "date": "2026-12-27",
-      "url": "https://www.hoyolab.com/article/47958876"
     },
     {
       "game": "zzz",
@@ -989,12 +1001,6 @@
       "url": "https://www.hoyolab.com/article/47950055"
     },
     {
-      "game": "zzz",
-      "title": "에이전트 미수록 영상 | 카프카 편",
-      "date": "2026-12-26",
-      "url": "https://www.hoyolab.com/article/47950272"
-    },
-    {
       "game": "hsr",
       "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
       "date": "2026-12-25",
@@ -1023,12 +1029,6 @@
       "title": "「별하늘 극장 4」 이벤트 OST 정식 출시",
       "date": "2026-12-24",
       "url": "https://www.hoyolab.com/article/47928233"
-    },
-    {
-      "game": "hsr",
-      "title": "[보상 이벤트] 〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 공략 토론 이벤트",
-      "date": "2026-12-23",
-      "url": "https://www.hoyolab.com/article/47913650"
     },
     {
       "game": "hsr",
@@ -1173,5 +1173,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-28T06:23:01.528Z"
+  "updatedAt": "2026-12-28T22:25:12.874Z"
 }
