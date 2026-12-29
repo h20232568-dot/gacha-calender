@@ -767,15 +767,8 @@
     },
     {
       "game": "genshin",
-      "code": "PJ2KEBRAYSRM",
-      "reward": "Primogem*60, Adventurer's Experience*5",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
-      "code": "QYJWFB784MFL",
-      "reward": "Primogem*60, Adventurer's Experience*5",
+      "code": "TSARITSA",
+      "reward": "Primogem*30, Mora*20000, Hero's Wit*2",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -947,6 +940,12 @@
       "url": "https://www.hoyolab.com/article/47979429"
     },
     {
+      "game": "genshin",
+      "title": "원신 | 애니메이션 컷신-「모조된 일각수」",
+      "date": "2026-12-29",
+      "url": "https://www.hoyolab.com/article/47982213"
+    },
+    {
       "game": "hsr",
       "title": "「폼폼 갤러리 | 휴대폰 배경화면」",
       "date": "2026-12-29",
@@ -1062,12 +1061,6 @@
     },
     {
       "game": "genshin",
-      "title": "속세를 떠도는 노래",
-      "date": "2026-12-22",
-      "url": "https://www.hoyolab.com/article/47903316"
-    },
-    {
-      "game": "genshin",
       "title": "귤중지락",
       "date": "2026-12-22",
       "url": "https://www.hoyolab.com/article/47905815"
@@ -1173,5 +1166,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-29T07:02:01.059Z"
+  "updatedAt": "2026-12-29T19:55:47.532Z"
 }
