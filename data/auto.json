@@ -744,6 +744,22 @@
       "sources": [
         "https://www.hoyolab.com/article/47507255"
       ]
+    },
+    {
+      "id": "auto-b-zzz-3.5",
+      "game": "zzz",
+      "version": "3.5",
+      "title": "젠레스 존 제로 3.5 버전 「우리들의 시대에」 특별 방송 | 정보 일람",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "vod": "",
+      "summary": "우리들의 시대에\n지난 세월의 노래와 새로이 밝아올 여명이… 마침내 이곳에서 다시 만난다.\n신규 에이전트 「세실리아」, 「휴기」 출시 임박!\n또한 신규 코스튬, 폴리크롬 혜택, 신규 스토리 및 이벤트 콘텐츠가 3.5 버전에서 로프꾼님을 찾아갑니다! 기대해 주세요!\n이번 특별 방송의 리딤코드는 2027년 1월 1일 24:59:59(KST)에 만료됩니다. 잊지 말고 교환해 주세요!\n아래 이미지를 확인해 이번 특별 방송 내용을 돌아보세요!",
+      "characters": [],
+      "content": [],
+      "codes": [],
+      "sources": [
+        "https://www.hoyolab.com/article/47993116"
+      ]
     }
   ],
   "codes": [
@@ -765,13 +781,6 @@
       "game": "genshin",
       "code": "BDDXLL2RKD9S",
       "reward": "Primogem*60, Adventurer's Experience*5",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
-      "code": "GS73XIABBB",
-      "reward": "Mora*30000, Hero's Wit*3, Mystic Enhancement Ore*5",
       "expires": "",
       "source": "hoyo-codes.seria.moe"
     },
@@ -924,6 +933,13 @@
     },
     {
       "game": "zzz",
+      "code": "WITHCECILIA",
+      "reward": "Polychrome*300, Senior Investigator Log*2, W-Engine Energy Module*3, Denny*30,000",
+      "expires": "",
+      "source": "hoyo-codes.seria.moe"
+    },
+    {
+      "game": "zzz",
       "code": "ZENLESSGIFT",
       "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
       "expires": "",
@@ -958,16 +974,16 @@
       "url": "https://www.hoyolab.com/article/47989464"
     },
     {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 리나 편",
+      "game": "genshin",
+      "title": "원신 | 애니메이션 컷신-「무구한 여명을 향해」",
       "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47988451"
+      "url": "https://www.hoyolab.com/article/47991534"
     },
     {
-      "game": "zzz",
-      "title": "3.4 버전 기간 한정 채널(하반기)",
+      "game": "genshin",
+      "title": "「바람의 노래와 꽃의 이름」 이벤트 소개——이벤트 참여 시 한정 무기 획득 가능!",
       "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47989076"
+      "url": "https://www.hoyolab.com/article/47991615"
     },
     {
       "game": "zzz",
@@ -986,6 +1002,36 @@
       "title": "[보상 이벤트] 이벤트에 참여하고 오리지널 마스터 테이프x10 획득하기!",
       "date": "2026-12-30",
       "url": "https://www.hoyolab.com/article/47989475"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 3.5 버전 「우리들의 시대에」 특별 방송 예고 - 방송까지 앞으로 1시간!",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47991755"
+    },
+    {
+      "game": "zzz",
+      "title": "3.5 버전 PV 「우리들의 시대에」 | 젠레스 존 제로",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47992805"
+    },
+    {
+      "game": "zzz",
+      "title": "세계관 PV 「옛 도시 재건 계획」 | 젠레스 존 제로",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47992943"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 3.5 버전 「우리들의 시대에」 특별 방송 | 정보 일람",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47993116"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 세계관 PV 캐릭터 공개",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47993426"
     },
     {
       "game": "genshin",
@@ -1018,40 +1064,10 @@
       "url": "https://www.hoyolab.com/article/47979386"
     },
     {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 록시 편",
-      "date": "2026-12-29",
-      "url": "https://www.hoyolab.com/article/47978681"
-    },
-    {
-      "game": "zzz",
-      "title": "생일 축하해, 록시 | 다 함께 퇴근",
-      "date": "2026-12-29",
-      "url": "https://www.hoyolab.com/article/47979509"
-    },
-    {
       "game": "hsr",
       "title": "「은하열차 공략 가이드」 웹 페이지 업데이트, 4.8 버전 공략 공모 이벤트 절찬리 진행 중!",
       "date": "2026-12-28",
       "url": "https://www.hoyolab.com/article/47972807"
-    },
-    {
-      "game": "zzz",
-      "title": "배경화면 공유 | 로빈&카프카 테마 배경화면",
-      "date": "2026-12-28",
-      "url": "https://www.hoyolab.com/article/47971953"
-    },
-    {
-      "game": "genshin",
-      "title": "「따뜻한 겨울의 놀이공원」 임무를 완료하고 겨울 한정 선물 받아 가세요",
-      "date": "2026-12-27",
-      "url": "https://www.hoyolab.com/article/47959592"
-    },
-    {
-      "game": "genshin",
-      "title": "전망: 계속되는 여정",
-      "date": "2026-12-26",
-      "url": "https://www.hoyolab.com/article/47950053"
     },
     {
       "game": "hsr",
@@ -1190,5 +1206,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-30T06:18:54.123Z"
+  "updatedAt": "2026-12-30T23:36:39.815Z"
 }
