@@ -640,6 +640,30 @@
       "sources": [
         "https://www.hoyolab.com/article/47938925"
       ]
+    },
+    {
+      "id": "auto-zzz-banner-2027-01-01-2027-01-12",
+      "game": "zzz",
+      "type": "banner",
+      "title": "3.4 2차 픽업: 앨리스",
+      "start": "2027-01-01",
+      "end": "2027-01-12",
+      "note": "종료 2027-01-12 15:59 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47989076"
+      ]
+    },
+    {
+      "id": "auto-zzz-banner-2027-01-01-2027-01-21",
+      "game": "zzz",
+      "type": "banner",
+      "title": "3.4 2차 픽업: 카프카",
+      "start": "2027-01-01",
+      "end": "2027-01-21",
+      "note": "종료 2027-01-21 15:59 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/47989076"
+      ]
     }
   ],
   "broadcasts": [
@@ -923,6 +947,48 @@
   "news": [
     {
       "game": "genshin",
+      "title": "원신 | 스페셜 EP - 「And the Snow Falls」 MV",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47989075"
+    },
+    {
+      "game": "genshin",
+      "title": "〈원신〉 게임 오리지널 EP 앨범 〈And the Snow Falls〉 정식 출시",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47989464"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 리나 편",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47988451"
+    },
+    {
+      "game": "zzz",
+      "title": "3.4 버전 기간 한정 채널(하반기)",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47989076"
+    },
+    {
+      "game": "zzz",
+      "title": "「서프라이즈 배송 중」 이벤트 설명",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47989186"
+    },
+    {
+      "game": "zzz",
+      "title": "「찰칵! 핫이슈를 찾아서!」 이벤트 설명",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47989280"
+    },
+    {
+      "game": "zzz",
+      "title": "[보상 이벤트] 이벤트에 참여하고 오리지널 마스터 테이프x10 획득하기!",
+      "date": "2026-12-30",
+      "url": "https://www.hoyolab.com/article/47989475"
+    },
+    {
+      "game": "genshin",
       "title": "원신 | 아나스타샤 애니메이션 MV-「And the Snow Falls」",
       "date": "2026-12-29",
       "url": "https://www.hoyolab.com/article/47979384"
@@ -971,30 +1037,6 @@
     },
     {
       "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 클라렛 편",
-      "date": "2026-12-28",
-      "url": "https://www.hoyolab.com/article/47968576"
-    },
-    {
-      "game": "zzz",
-      "title": "카프카 캐릭터 플레이 「거미줄을 찾아서」 | 젠레스 존 제로",
-      "date": "2026-12-28",
-      "url": "https://www.hoyolab.com/article/47969320"
-    },
-    {
-      "game": "zzz",
-      "title": "에이전트 메커니즘 소개 | 카프카 편",
-      "date": "2026-12-28",
-      "url": "https://www.hoyolab.com/article/47969531"
-    },
-    {
-      "game": "zzz",
-      "title": "「거미가 남긴 악장」 W-엔진 프리뷰 영상",
-      "date": "2026-12-28",
-      "url": "https://www.hoyolab.com/article/47971839"
-    },
-    {
-      "game": "zzz",
       "title": "배경화면 공유 | 로빈&카프카 테마 배경화면",
       "date": "2026-12-28",
       "url": "https://www.hoyolab.com/article/47971953"
@@ -1004,12 +1046,6 @@
       "title": "「따뜻한 겨울의 놀이공원」 임무를 완료하고 겨울 한정 선물 받아 가세요",
       "date": "2026-12-27",
       "url": "https://www.hoyolab.com/article/47959592"
-    },
-    {
-      "game": "zzz",
-      "title": "판매 불가 영상 | 카프카",
-      "date": "2026-12-27",
-      "url": "https://www.hoyolab.com/article/47961979"
     },
     {
       "game": "genshin",
@@ -1028,12 +1064,6 @@
       "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
       "date": "2026-12-25",
       "url": "https://www.hoyolab.com/article/47933869"
-    },
-    {
-      "game": "genshin",
-      "title": "훌륭한 메이드가 되려면 끊임없는 수양은 필수!",
-      "date": "2026-12-24",
-      "url": "https://www.hoyolab.com/article/47927318"
     },
     {
       "game": "hsr",
@@ -1058,12 +1088,6 @@
       "title": "「은하 워프 프로젝트」 테스트 모집 알림",
       "date": "2026-12-23",
       "url": "https://www.hoyolab.com/article/47915375"
-    },
-    {
-      "game": "genshin",
-      "title": "귤중지락",
-      "date": "2026-12-22",
-      "url": "https://www.hoyolab.com/article/47905815"
     },
     {
       "game": "wuwa",
@@ -1166,5 +1190,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-29T19:55:47.532Z"
+  "updatedAt": "2026-12-30T06:18:54.123Z"
 }
