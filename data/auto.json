@@ -963,6 +963,30 @@
   "news": [
     {
       "game": "genshin",
+      "title": "「일곱 성인의 소환」 격투 모드: 자동 대전",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/47999349"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 교활한 토끼굴 편",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/47998618"
+    },
+    {
+      "game": "zzz",
+      "title": "생일 축하해, 세베리안 | 더 바랄 것 없는",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/47999450"
+    },
+    {
+      "game": "zzz",
+      "title": "리두 촬영장 비하인드",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/47999546"
+    },
+    {
+      "game": "genshin",
       "title": "원신 | 스페셜 EP - 「And the Snow Falls」 MV",
       "date": "2026-12-30",
       "url": "https://www.hoyolab.com/article/47989075"
@@ -984,24 +1008,6 @@
       "title": "「바람의 노래와 꽃의 이름」 이벤트 소개——이벤트 참여 시 한정 무기 획득 가능!",
       "date": "2026-12-30",
       "url": "https://www.hoyolab.com/article/47991615"
-    },
-    {
-      "game": "zzz",
-      "title": "「서프라이즈 배송 중」 이벤트 설명",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47989186"
-    },
-    {
-      "game": "zzz",
-      "title": "「찰칵! 핫이슈를 찾아서!」 이벤트 설명",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47989280"
-    },
-    {
-      "game": "zzz",
-      "title": "[보상 이벤트] 이벤트에 참여하고 오리지널 마스터 테이프x10 획득하기!",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47989475"
     },
     {
       "game": "zzz",
@@ -1032,12 +1038,6 @@
       "title": "〈젠레스 존 제로〉 세계관 PV 캐릭터 공개",
       "date": "2026-12-30",
       "url": "https://www.hoyolab.com/article/47993426"
-    },
-    {
-      "game": "genshin",
-      "title": "원신 | 아나스타샤 애니메이션 MV-「And the Snow Falls」",
-      "date": "2026-12-29",
-      "url": "https://www.hoyolab.com/article/47979384"
     },
     {
       "game": "genshin",
@@ -1206,5 +1206,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-30T23:36:39.815Z"
+  "updatedAt": "2026-12-31T06:15:31.467Z"
 }
