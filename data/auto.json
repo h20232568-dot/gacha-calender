@@ -777,13 +777,6 @@
   "codes": [
     {
       "game": "genshin",
-      "code": "AMONGSNEZHNAYA",
-      "reward": "Mora*20000, Hero's Wit*3, Rimecurrant Ice Cream, Mint Jelly",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "genshin",
       "code": "ANASTASYA",
       "reward": "Mora*20000, Hero's Wit*2, Mystic Enhancement Ore*2",
       "expires": "",
@@ -974,6 +967,12 @@
   ],
   "news": [
     {
+      "game": "hsr",
+      "title": "그림자를 남기는 별의 여정 | 은하열차 라이브 방송, 다시 시작",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48006264"
+    },
+    {
       "game": "genshin",
       "title": "「일곱 성인의 소환」 격투 모드: 자동 대전",
       "date": "2026-12-31",
@@ -1112,12 +1111,6 @@
       "url": "https://www.hoyolab.com/article/47928233"
     },
     {
-      "game": "hsr",
-      "title": "「은하 워프 프로젝트」 테스트 모집 알림",
-      "date": "2026-12-23",
-      "url": "https://www.hoyolab.com/article/47915375"
-    },
-    {
       "game": "wuwa",
       "title": "「저물어 가는 고향, 아물지 않은 상처」 4.0 버전 업데이트 내용 안내",
       "date": "2026-12-22",
@@ -1218,5 +1211,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-31T14:35:56.401Z"
+  "updatedAt": "2026-12-31T23:34:42.766Z"
 }
