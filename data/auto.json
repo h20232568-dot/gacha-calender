@@ -664,6 +664,18 @@
       "sources": [
         "https://www.hoyolab.com/article/47989076"
       ]
+    },
+    {
+      "id": "auto-genshin-banner-2027-01-05-2027-01-26",
+      "game": "genshin",
+      "type": "banner",
+      "title": "7.3 2차 픽업: 니콜 · 바르카",
+      "start": "2027-01-05",
+      "end": "2027-01-26",
+      "note": "종료 2027-01-26 16:59 (KST)",
+      "sources": [
+        "https://www.hoyolab.com/article/48001187"
+      ]
     }
   ],
   "broadcasts": [
@@ -968,6 +980,42 @@
       "url": "https://www.hoyolab.com/article/47999349"
     },
     {
+      "game": "genshin",
+      "title": "7.3 버전 이벤트 기원 알림 제2회",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/48001187"
+    },
+    {
+      "game": "genshin",
+      "title": "「그녀가 사랑한 세상」 7.3 버전 이벤트 알림 제2회",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/48001275"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 2026 특별 라디오 | 방송 안내",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/48001692"
+    },
+    {
+      "game": "genshin",
+      "title": "외부 프로그램 부정 사용에 따른 계정 제재 안내",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/48001694"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 스토리 PV-「…추억」",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/48002247"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 스토리 PV-「떠올릴 수 없는 추억」",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/48002343"
+    },
+    {
       "game": "zzz",
       "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 교활한 토끼굴 편",
       "date": "2026-12-31",
@@ -986,34 +1034,16 @@
       "url": "https://www.hoyolab.com/article/47999546"
     },
     {
-      "game": "genshin",
-      "title": "원신 | 스페셜 EP - 「And the Snow Falls」 MV",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47989075"
-    },
-    {
-      "game": "genshin",
-      "title": "〈원신〉 게임 오리지널 EP 앨범 〈And the Snow Falls〉 정식 출시",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47989464"
-    },
-    {
-      "game": "genshin",
-      "title": "원신 | 애니메이션 컷신-「무구한 여명을 향해」",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47991534"
+      "game": "zzz",
+      "title": "🎁리두에 울려 퍼지는 별들의 축복",
+      "date": "2026-12-31",
+      "url": "https://www.hoyolab.com/article/48002249"
     },
     {
       "game": "genshin",
       "title": "「바람의 노래와 꽃의 이름」 이벤트 소개——이벤트 참여 시 한정 무기 획득 가능!",
       "date": "2026-12-30",
       "url": "https://www.hoyolab.com/article/47991615"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 3.5 버전 「우리들의 시대에」 특별 방송 예고 - 방송까지 앞으로 1시간!",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47991755"
     },
     {
       "game": "zzz",
@@ -1038,24 +1068,6 @@
       "title": "〈젠레스 존 제로〉 세계관 PV 캐릭터 공개",
       "date": "2026-12-30",
       "url": "https://www.hoyolab.com/article/47993426"
-    },
-    {
-      "game": "genshin",
-      "title": "「바람의 노래와 꽃의 이름」 이벤트: 참여 시 이벤트 전용 무기 「양손검·라이언의 열정」 획득 가능",
-      "date": "2026-12-29",
-      "url": "https://www.hoyolab.com/article/47979385"
-    },
-    {
-      "game": "genshin",
-      "title": "또다시, 눈이 내립니다…",
-      "date": "2026-12-29",
-      "url": "https://www.hoyolab.com/article/47979429"
-    },
-    {
-      "game": "genshin",
-      "title": "원신 | 애니메이션 컷신-「모조된 일각수」",
-      "date": "2026-12-29",
-      "url": "https://www.hoyolab.com/article/47982213"
     },
     {
       "game": "hsr",
@@ -1206,5 +1218,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-31T06:15:31.467Z"
+  "updatedAt": "2026-12-31T14:35:56.401Z"
 }
