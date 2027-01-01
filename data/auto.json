@@ -937,13 +937,6 @@
     },
     {
       "game": "zzz",
-      "code": "WITHCECILIA",
-      "reward": "Polychrome*300, Senior Investigator Log*2, W-Engine Energy Module*3, Denny*30,000",
-      "expires": "",
-      "source": "hoyo-codes.seria.moe"
-    },
-    {
-      "game": "zzz",
       "code": "ZENLESSGIFT",
       "reward": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
       "expires": "",
@@ -970,6 +963,12 @@
       "title": "원신 | 애니메이션 컷신-「운명의 속편」",
       "date": "2027-01-01",
       "url": "https://www.hoyolab.com/article/48012679"
+    },
+    {
+      "game": "genshin",
+      "title": "원신 | 애니메이션 컷신-「사랑에서 태어난 존재」",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48016650"
     },
     {
       "game": "hsr",
@@ -1012,12 +1011,6 @@
       "title": "생일 축하해, 청의 | 오늘만큼은 화려하게",
       "date": "2027-01-01",
       "url": "https://www.hoyolab.com/article/48012930"
-    },
-    {
-      "game": "genshin",
-      "title": "「일곱 성인의 소환」 격투 모드: 자동 대전",
-      "date": "2026-12-31",
-      "url": "https://www.hoyolab.com/article/47999349"
     },
     {
       "game": "genshin",
@@ -1210,5 +1203,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2027-01-01T06:49:47.869Z"
+  "updatedAt": "2027-01-01T19:49:34.024Z"
 }
