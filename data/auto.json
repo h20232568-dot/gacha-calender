@@ -747,7 +747,6 @@
       "version": "3.4",
       "title": "젠레스 존 제로 3.4 버전 「긴 나날의 끝자락」 특별 방송 | 정보 일람",
       "date": "2026-11-20",
-      "time": "19:30",
       "vod": "",
       "summary": "긴 나날의 끝자락\n——하늘은 맑고, 등대는 영원히 빛나기를.\n신규 에이전트 「태양을 가져온 자」, 「카프카」, 「로빈」 출시 임박!\n또한 신규 코스튬, 에이전트 변조 복각, 신규 스토리 및 콘텐츠가 3.4 버전에서 로프꾼님을 찾아갑니다! 기대해 주세요!\n이번 특별 방송의 리딤코드는 11월 22일 24:59:59(KST)에 만료됩니다. 잊지 말고 교환해 주세요!\n아래 이미지를 확인해 이번 특별 방송 내용을 돌아보세요!",
       "characters": [],
@@ -967,10 +966,52 @@
   ],
   "news": [
     {
+      "game": "genshin",
+      "title": "원신 | 애니메이션 컷신-「운명의 속편」",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48012679"
+    },
+    {
       "game": "hsr",
       "title": "그림자를 남기는 별의 여정 | 은하열차 라이브 방송, 다시 시작",
       "date": "2027-01-01",
       "url": "https://www.hoyolab.com/article/48006264"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 레미엘 편",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48011730"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 2027년 1월 달력 월페이퍼",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48012451"
+    },
+    {
+      "game": "zzz",
+      "title": "[폴리크롬 보상] 3.4 버전 HoYoverse 충전센터 공유 이벤트——제2탄",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48012678"
+    },
+    {
+      "game": "zzz",
+      "title": "새롭게 시작 | 새로운 소원 성취 중",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48012680"
+    },
+    {
+      "game": "zzz",
+      "title": "긴 나날의 끝자락 | 3.4 버전 내용 일람(하반기)",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48012833"
+    },
+    {
+      "game": "zzz",
+      "title": "생일 축하해, 청의 | 오늘만큼은 화려하게",
+      "date": "2027-01-01",
+      "url": "https://www.hoyolab.com/article/48012930"
     },
     {
       "game": "genshin",
@@ -1016,18 +1057,6 @@
     },
     {
       "game": "zzz",
-      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 교활한 토끼굴 편",
-      "date": "2026-12-31",
-      "url": "https://www.hoyolab.com/article/47998618"
-    },
-    {
-      "game": "zzz",
-      "title": "생일 축하해, 세베리안 | 더 바랄 것 없는",
-      "date": "2026-12-31",
-      "url": "https://www.hoyolab.com/article/47999450"
-    },
-    {
-      "game": "zzz",
       "title": "리두 촬영장 비하인드",
       "date": "2026-12-31",
       "url": "https://www.hoyolab.com/article/47999546"
@@ -1037,36 +1066,6 @@
       "title": "🎁리두에 울려 퍼지는 별들의 축복",
       "date": "2026-12-31",
       "url": "https://www.hoyolab.com/article/48002249"
-    },
-    {
-      "game": "genshin",
-      "title": "「바람의 노래와 꽃의 이름」 이벤트 소개——이벤트 참여 시 한정 무기 획득 가능!",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47991615"
-    },
-    {
-      "game": "zzz",
-      "title": "3.5 버전 PV 「우리들의 시대에」 | 젠레스 존 제로",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47992805"
-    },
-    {
-      "game": "zzz",
-      "title": "세계관 PV 「옛 도시 재건 계획」 | 젠레스 존 제로",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47992943"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 3.5 버전 「우리들의 시대에」 특별 방송 | 정보 일람",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47993116"
-    },
-    {
-      "game": "zzz",
-      "title": "〈젠레스 존 제로〉 세계관 PV 캐릭터 공개",
-      "date": "2026-12-30",
-      "url": "https://www.hoyolab.com/article/47993426"
     },
     {
       "game": "hsr",
@@ -1211,5 +1210,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2026-12-31T23:34:42.766Z"
+  "updatedAt": "2027-01-01T06:49:47.869Z"
 }
