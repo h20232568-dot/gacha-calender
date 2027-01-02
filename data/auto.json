@@ -960,6 +960,24 @@
   "news": [
     {
       "game": "genshin",
+      "title": "원신 | 애니메이션 컷신-「메타트론」",
+      "date": "2027-01-02",
+      "url": "https://www.hoyolab.com/article/48025823"
+    },
+    {
+      "game": "genshin",
+      "title": "범부의 몸으로 전설이 되리라——바르카·심층 탐구",
+      "date": "2027-01-02",
+      "url": "https://www.hoyolab.com/article/48025897"
+    },
+    {
+      "game": "zzz",
+      "title": "〈젠레스 존 제로〉 성우진의 새해 인사말 - 비비안 편",
+      "date": "2027-01-02",
+      "url": "https://www.hoyolab.com/article/48024999"
+    },
+    {
+      "game": "genshin",
       "title": "원신 | 애니메이션 컷신-「운명의 속편」",
       "date": "2027-01-01",
       "url": "https://www.hoyolab.com/article/48012679"
@@ -1014,18 +1032,6 @@
     },
     {
       "game": "genshin",
-      "title": "7.3 버전 이벤트 기원 알림 제2회",
-      "date": "2026-12-31",
-      "url": "https://www.hoyolab.com/article/48001187"
-    },
-    {
-      "game": "genshin",
-      "title": "「그녀가 사랑한 세상」 7.3 버전 이벤트 알림 제2회",
-      "date": "2026-12-31",
-      "url": "https://www.hoyolab.com/article/48001275"
-    },
-    {
-      "game": "genshin",
       "title": "원신 2026 특별 라디오 | 방송 안내",
       "date": "2026-12-31",
       "url": "https://www.hoyolab.com/article/48001692"
@@ -1047,12 +1053,6 @@
       "title": "원신 | 스토리 PV-「떠올릴 수 없는 추억」",
       "date": "2026-12-31",
       "url": "https://www.hoyolab.com/article/48002343"
-    },
-    {
-      "game": "zzz",
-      "title": "리두 촬영장 비하인드",
-      "date": "2026-12-31",
-      "url": "https://www.hoyolab.com/article/47999546"
     },
     {
       "game": "zzz",
@@ -1203,5 +1203,5 @@
     "Suoming": "쇄명",
     "Yangyang: Xuanling": "양양·현령"
   },
-  "updatedAt": "2027-01-01T19:49:34.024Z"
+  "updatedAt": "2027-01-02T06:05:30.072Z"
 }
